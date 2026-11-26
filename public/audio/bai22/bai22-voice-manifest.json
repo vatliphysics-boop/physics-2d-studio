@@ -1,0 +1,2073 @@
+{
+  "seriesTitle": "HÀNH TRÌNH KHÁM PHÁ VẬT LÍ",
+  "episodeTitle": "Tập 02: BÍ MẬT NĂNG LƯỢNG BÊN TRONG HẠT NHÂN",
+  "lessonTitle": "Bài 22: Phản ứng hạt nhân và năng lượng liên kết (SGK Vật lí 12 KNTT, tr. 96–103)",
+  "fps": 24,
+  "sampleRate": 48000,
+  "totalFrames": 11330,
+  "totalDurationSec": 472.083,
+  "totalDurationFormatted": "07:52.08",
+  "totalLines": 53,
+  "totalTakesSynthesized": 79,
+  "scenes": [
+    {
+      "scene": 1,
+      "chapter": 1,
+      "code": "C01",
+      "title": "Tiếp nối Bài 21",
+      "theme": "mystery-stamp",
+      "startFrame": 0,
+      "endFrame": 352,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c01-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "curious-opening",
+          "directorNote": "Tò mò mở sổ ghi chép, nhấn nhẹ câu hỏi cuối tự nhiên chất giọng Sài Gòn",
+          "captionText": "Ở tập trước, tụi mình đã khám phá ra hạt nhân nguyên tử. Nhưng liệu hạt nhân này có thể biến thành hạt nhân của một nguyên tố khác không ta?",
+          "selectedFile": "audio/bai22/selected/c01-linh-01.wav",
+          "selectedTake": 2,
+          "durationSec": 8.887,
+          "rmsDb": -18.32,
+          "localStartFrame": 28,
+          "localEndFrame": 242,
+          "globalStartFrame": 28,
+          "globalEndFrame": 242,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c01-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 9.008,
+              "rmsDb": -18.18,
+              "peakDb": -2.38
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c01-linh-01_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 8.887,
+              "rmsDb": -18.32,
+              "peakDb": -3.33
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c01-linh-01_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 9.093,
+              "rmsDb": -17.89,
+              "peakDb": -3.97
+            }
+          ]
+        },
+        {
+          "id": "c01-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "playful-amazed",
+          "directorNote": "Tinh nghịch bật cười nhẹ, lém lỉnh",
+          "captionText": "Nghe giống phép thuật quá vậy!",
+          "selectedFile": "audio/bai22/selected/c01-alpha-02.wav",
+          "selectedTake": 2,
+          "durationSec": 1.4,
+          "rmsDb": -16.99,
+          "localStartFrame": 253,
+          "localEndFrame": 287,
+          "globalStartFrame": 253,
+          "globalEndFrame": 287,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c01-alpha-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.378,
+              "rmsDb": -17.1,
+              "peakDb": -0.0
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c01-alpha-02_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.4,
+              "rmsDb": -16.99,
+              "peakDb": -1.11
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c01-alpha-02_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.582,
+              "rmsDb": -17.56,
+              "peakDb": -1.77
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "chapter": 1,
+      "code": "C02",
+      "title": "Bí ẩn chiếc tem",
+      "theme": "mystery-stamp",
+      "startFrame": 352,
+      "endFrame": 704,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c02-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "surprised-curious",
+          "directorNote": "Ngạc nhiên dừng lại khi thấy Nitrogen biến thành Oxygen trên tem thư 1971",
+          "captionText": "Khoan đã... Nitrogen lại biến thành oxygen? Làm sao chuyện đó có thể xảy ra?",
+          "selectedFile": "audio/bai22/selected/c02-linh-01.wav",
+          "selectedTake": 2,
+          "durationSec": 7.166,
+          "rmsDb": -18.96,
+          "localStartFrame": 24,
+          "localEndFrame": 196,
+          "globalStartFrame": 376,
+          "globalEndFrame": 548,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c02-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 6.64,
+              "rmsDb": -19.73,
+              "peakDb": -4.03
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c02-linh-01_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.166,
+              "rmsDb": -18.96,
+              "peakDb": -3.67
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c02-linh-01_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 6.352,
+              "rmsDb": -19.35,
+              "peakDb": -4.05
+            }
+          ]
+        },
+        {
+          "id": "c02-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "confident-playful",
+          "directorNote": "Tự tin khẳng định vui tươi",
+          "captionText": "Không phải phép thuật đâu. Là vật lí đó!",
+          "selectedFile": "audio/bai22/selected/c02-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 2.323,
+          "rmsDb": -17.63,
+          "localStartFrame": 207,
+          "localEndFrame": 263,
+          "globalStartFrame": 559,
+          "globalEndFrame": 615,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c02-alpha-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 2.323,
+              "rmsDb": -17.63,
+              "peakDb": -0.1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "chapter": 1,
+      "code": "C03",
+      "title": "Quay ngược thời gian",
+      "theme": "history-quest",
+      "startFrame": 704,
+      "endFrame": 1056,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c03-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "historical-warm",
+          "directorNote": "Trầm ấm, dẫn dắt sang phòng thí nghiệm lịch sử 1919 của Rutherford",
+          "captionText": "Sau khi khám phá cấu trúc nguyên tử, Rutherford tiếp tục nghiên cứu xem điều gì xảy ra khi các hạt tương tác với hạt nhân.",
+          "selectedFile": "audio/bai22/selected/c03-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 7.163,
+          "rmsDb": -18.07,
+          "localStartFrame": 29,
+          "localEndFrame": 201,
+          "globalStartFrame": 733,
+          "globalEndFrame": 905,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c03-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.163,
+              "rmsDb": -18.07,
+              "peakDb": -1.77
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "chapter": 2,
+      "code": "C04",
+      "title": "Khám phá thiết bị Rutherford",
+      "theme": "history-quest",
+      "startFrame": 1056,
+      "endFrame": 1546,
+      "durationFrames": 490,
+      "durationSec": 20.417,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c04-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "clear-guide",
+          "directorNote": "Điềm tĩnh giới thiệu 4 bộ phận P, A, S, K trên sơ đồ Hình 22.1",
+          "captionText": "Trong thiết bị mô phỏng lịch sử này, nguồn phát hạt alpha đặt tại P, khí chứa nitrogen dẫn qua đường A, còn kính hiển vi K quan sát màn huỳnh quang S.",
+          "selectedFile": "audio/bai22/selected/c04-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 9.42,
+          "rmsDb": -17.55,
+          "localStartFrame": 22,
+          "localEndFrame": 249,
+          "globalStartFrame": 1078,
+          "globalEndFrame": 1305,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c04-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 9.42,
+              "rmsDb": -17.55,
+              "peakDb": -1.39
+            }
+          ]
+        },
+        {
+          "id": "c04-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "observant-clear",
+          "directorNote": "Nhấn mạnh sự khác biệt không dùng lá vàng như Bài 21",
+          "captionText": "Thiết bị lần này không dùng lá vàng như tập trước. Rutherford muốn tìm hiểu sự tương tác giữa hạt alpha và hạt nhân nitrogen.",
+          "selectedFile": "audio/bai22/selected/c04-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 8.197,
+          "rmsDb": -18.11,
+          "localStartFrame": 259,
+          "localEndFrame": 456,
+          "globalStartFrame": 1315,
+          "globalEndFrame": 1512,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c04-linh-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 8.197,
+              "rmsDb": -18.11,
+              "peakDb": -1.53
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "chapter": 2,
+      "code": "C05",
+      "title": "Quan sát thí nghiệm",
+      "theme": "history-quest",
+      "startFrame": 1546,
+      "endFrame": 1914,
+      "durationFrames": 368,
+      "durationSec": 15.333,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c05-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "documentary-discovery",
+          "directorNote": "Chậm rãi ghi nhận kết quả quan sát hạt nhân hydrogen xuất hiện",
+          "captionText": "Qua những kết quả quan sát, Rutherford nhận thấy có dấu hiệu xuất hiện hạt nhân hydrogen.",
+          "selectedFile": "audio/bai22/selected/c05-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 5.405,
+          "rmsDb": -18.06,
+          "localStartFrame": 29,
+          "localEndFrame": 159,
+          "globalStartFrame": 1575,
+          "globalEndFrame": 1705,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c05-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 5.405,
+              "rmsDb": -18.06,
+              "peakDb": -2.5
+            }
+          ]
+        },
+        {
+          "id": "c05-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "focused-note",
+          "directorNote": "Tập trung ghi sổ tay hiện tượng vừa quan sát",
+          "captionText": "Có những đốm sáng bất thường trên màn huỳnh quang... dấu hiệu của hạt nhân hydrogen!",
+          "selectedFile": "audio/bai22/selected/c05-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 6.4,
+          "rmsDb": -18.27,
+          "localStartFrame": 170,
+          "localEndFrame": 324,
+          "globalStartFrame": 1716,
+          "globalEndFrame": 1870,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c05-linh-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 6.4,
+              "rmsDb": -18.27,
+              "peakDb": -2.19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "chapter": 2,
+      "code": "C06",
+      "title": "Câu hỏi chưa có lời giải",
+      "theme": "history-quest",
+      "startFrame": 1914,
+      "endFrame": 2266,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c06-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "puzzled-thinking",
+          "directorNote": "Trăn trở đặt câu hỏi khoa học tiếp nối",
+          "captionText": "Nhưng nếu có hydrogen xuất hiện... thì phần còn lại của hạt nhân nitrogen đã đi đâu?",
+          "selectedFile": "audio/bai22/selected/c06-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 6.125,
+          "rmsDb": -17.43,
+          "localStartFrame": 24,
+          "localEndFrame": 171,
+          "globalStartFrame": 1938,
+          "globalEndFrame": 2085,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c06-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 6.125,
+              "rmsDb": -17.43,
+              "peakDb": -2.88
+            }
+          ]
+        },
+        {
+          "id": "c06-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "eager-detective",
+          "directorNote": "Hào hứng rủ đi tìm dấu vết các hạt",
+          "captionText": "Muốn biết, mình phải tìm được dấu vết của các hạt!",
+          "selectedFile": "audio/bai22/selected/c06-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 2.631,
+          "rmsDb": -16.44,
+          "localStartFrame": 181,
+          "localEndFrame": 245,
+          "globalStartFrame": 2095,
+          "globalEndFrame": 2159,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c06-alpha-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 2.631,
+              "rmsDb": -16.44,
+              "peakDb": -0.49
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "chapter": 2,
+      "code": "C07",
+      "title": "Buồng sương Blackett",
+      "theme": "blackett-chamber",
+      "startFrame": 2266,
+      "endFrame": 2618,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c07-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "atmospheric-documentary",
+          "directorNote": "Trầm ấm giới thiệu buồng sương của Patrick Blackett",
+          "captionText": "Blackett sử dụng buồng sương để ghi lại dấu vết của những hạt mang điện khi chúng chuyển động.",
+          "selectedFile": "audio/bai22/selected/c07-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 5.443,
+          "rmsDb": -17.87,
+          "localStartFrame": 24,
+          "localEndFrame": 155,
+          "globalStartFrame": 2290,
+          "globalEndFrame": 2421,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c07-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 5.443,
+              "rmsDb": -17.87,
+              "peakDb": -2.52
+            }
+          ]
+        },
+        {
+          "id": "c07-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "curious-surprised",
+          "directorNote": "Ngạc nhiên hỏi lại ở chữ Ủa",
+          "captionText": "Ủa, vậy là mình có thể nhìn thấy đường đi của những hạt nhỏ xíu đó hả?",
+          "selectedFile": "audio/bai22/selected/c07-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 4.994,
+          "rmsDb": -18.6,
+          "localStartFrame": 165,
+          "localEndFrame": 285,
+          "globalStartFrame": 2431,
+          "globalEndFrame": 2551,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c07-linh-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 4.994,
+              "rmsDb": -18.6,
+              "peakDb": -1.64
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "chapter": 2,
+      "code": "C08",
+      "title": "Vì sao có vết sương?",
+      "theme": "blackett-chamber",
+      "startFrame": 2618,
+      "endFrame": 2970,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c08-alpha-01",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "proud-playful",
+          "directorNote": "Vui vẻ khoe dấu vết ngưng tụ dọc đường bay",
+          "captionText": "Tui đi qua đâu, ở đó có thể xuất hiện dấu vết!",
+          "selectedFile": "audio/bai22/selected/c08-alpha-01.wav",
+          "selectedTake": 1,
+          "durationSec": 2.416,
+          "rmsDb": -17.23,
+          "localStartFrame": 24,
+          "localEndFrame": 82,
+          "globalStartFrame": 2642,
+          "globalEndFrame": 2700,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c08-alpha-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 2.416,
+              "rmsDb": -17.23,
+              "peakDb": -2.73
+            }
+          ]
+        },
+        {
+          "id": "c08-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "insightful-nod",
+          "directorNote": "Gật gù chốt chuẩn xác bản chất vật lí không nhầm vết sương với hạt",
+          "captionText": "Vậy cái mình thấy là vết sương do hơi ngưng tụ dọc đường ion hóa, chứ không phải bản thân hạt alpha.",
+          "selectedFile": "audio/bai22/selected/c08-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 7.27,
+          "rmsDb": -17.77,
+          "localStartFrame": 92,
+          "localEndFrame": 267,
+          "globalStartFrame": 2710,
+          "globalEndFrame": 2885,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c08-linh-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.27,
+              "rmsDb": -17.77,
+              "peakDb": -2.6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 9,
+      "chapter": 2,
+      "code": "C09",
+      "title": "Bằng chứng chữ Y",
+      "theme": "y-track-hush",
+      "startFrame": 2970,
+      "endFrame": 3322,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.7,
+      "lines": [
+        {
+          "id": "c09-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "startled-discovery",
+          "directorNote": "Bất ngờ thốt lên sau khoảng lặng khi phát hiện vết sương rẽ nhánh chữ Y",
+          "captionText": "Khoan! Nhìn kìa! Một vết đi tới rồi tách thành hai nhánh!",
+          "selectedFile": "audio/bai22/selected/c09-linh-01.wav",
+          "selectedTake": 2,
+          "durationSec": 4.585,
+          "rmsDb": -18.08,
+          "localStartFrame": 40,
+          "localEndFrame": 151,
+          "globalStartFrame": 3010,
+          "globalEndFrame": 3121,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c09-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 4.843,
+              "rmsDb": -17.78,
+              "peakDb": -1.12
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c09-linh-01_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 4.585,
+              "rmsDb": -18.08,
+              "peakDb": -1.26
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c09-linh-01_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 4.65,
+              "rmsDb": -17.77,
+              "peakDb": -1.95
+            }
+          ]
+        },
+        {
+          "id": "c09-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "wide-eyed-shock",
+          "directorNote": "Ngơ ngác bất ngờ trước nhánh chữ Y",
+          "captionText": "Ủa? Chuyện gì vừa xảy ra vậy?",
+          "selectedFile": "audio/bai22/selected/c09-alpha-02.wav",
+          "selectedTake": 2,
+          "durationSec": 1.659,
+          "rmsDb": -16.14,
+          "localStartFrame": 161,
+          "localEndFrame": 201,
+          "globalStartFrame": 3131,
+          "globalEndFrame": 3171,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c09-alpha-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.627,
+              "rmsDb": -17.58,
+              "peakDb": -1.54
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c09-alpha-02_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.659,
+              "rmsDb": -16.14,
+              "peakDb": -0.0
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c09-alpha-02_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.699,
+              "rmsDb": -17.16,
+              "peakDb": -1.49
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 10,
+      "chapter": 2,
+      "code": "C10",
+      "title": "Giải mã phản ứng",
+      "theme": "reaction-eureka",
+      "startFrame": 3322,
+      "endFrame": 3748,
+      "durationFrames": 426,
+      "durationSec": 17.75,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c10-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "triumphant-warm",
+          "directorNote": "Trang trọng công bố bằng chứng năm 1925 của Blackett",
+          "captionText": "Năm 1925, bằng chứng từ Blackett giúp làm sáng tỏ sự biến đổi này. Một tương tác hạt nhân đã tạo ra những hạt nhân mới: oxygen-17 và hydrogen-1.",
+          "selectedFile": "audio/bai22/selected/c10-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 12.085,
+          "rmsDb": -18.06,
+          "localStartFrame": 22,
+          "localEndFrame": 313,
+          "globalStartFrame": 3344,
+          "globalEndFrame": 3635,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c10-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 12.085,
+              "rmsDb": -18.06,
+              "peakDb": -1.13
+            }
+          ]
+        },
+        {
+          "id": "c10-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "eureka-joy",
+          "directorNote": "Vỡ òa phấn khích khi câu hỏi đầu phim được giải đáp",
+          "captionText": "Vậy nguyên tố thật sự có thể biến đổi!",
+          "selectedFile": "audio/bai22/selected/c10-linh-02.wav",
+          "selectedTake": 2,
+          "durationSec": 2.805,
+          "rmsDb": -18.71,
+          "localStartFrame": 323,
+          "localEndFrame": 391,
+          "globalStartFrame": 3645,
+          "globalEndFrame": 3713,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c10-linh-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 2.613,
+              "rmsDb": -17.77,
+              "peakDb": -1.17
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c10-linh-02_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 2.805,
+              "rmsDb": -18.71,
+              "peakDb": -3.26
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c10-linh-02_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 3.942,
+              "rmsDb": -18.72,
+              "peakDb": -3.08
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 11,
+      "chapter": 3,
+      "code": "C11",
+      "title": "Phản ứng hạt nhân là gì?",
+      "theme": "reaction-eureka",
+      "startFrame": 3748,
+      "endFrame": 4100,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c11-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "clear-comparison",
+          "directorNote": "Đối chiếu mạch lạc phản ứng hóa học và phản ứng hạt nhân",
+          "captionText": "Phản ứng hóa học làm thay đổi cách các nguyên tử liên kết. Còn phản ứng hạt nhân có thể làm biến đổi chính hạt nhân.",
+          "selectedFile": "audio/bai22/selected/c11-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 8.077,
+          "rmsDb": -17.6,
+          "localStartFrame": 22,
+          "localEndFrame": 216,
+          "globalStartFrame": 3770,
+          "globalEndFrame": 3964,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c11-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 8.077,
+              "rmsDb": -17.6,
+              "peakDb": -2.39
+            }
+          ]
+        },
+        {
+          "id": "c11-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "lively-emphasis",
+          "directorNote": "Nhấn mạnh vui vẻ kiểu miền Nam",
+          "captionText": "Khác nhau dữ lắm nha!",
+          "selectedFile": "audio/bai22/selected/c11-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 1.252,
+          "rmsDb": -17.04,
+          "localStartFrame": 226,
+          "localEndFrame": 257,
+          "globalStartFrame": 3974,
+          "globalEndFrame": 4005,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c11-alpha-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.252,
+              "rmsDb": -17.04,
+              "peakDb": -0.0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 12,
+      "chapter": 3,
+      "code": "C12",
+      "title": "Kích thích và tự phát",
+      "theme": "reaction-eureka",
+      "startFrame": 4100,
+      "endFrame": 4452,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c12-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "informative-warm",
+          "directorNote": "Giải thích hai nhóm phản ứng kích thích và tự phát rõ ràng",
+          "captionText": "Có phản ứng cần sự tương tác từ bên ngoài, gọi là phản ứng hạt nhân kích thích. Nhưng cũng có những hạt nhân không bền tự biến đổi mà không cần tác động kích thích.",
+          "selectedFile": "audio/bai22/selected/c12-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 10.426,
+          "rmsDb": -18.35,
+          "localStartFrame": 24,
+          "localEndFrame": 275,
+          "globalStartFrame": 4124,
+          "globalEndFrame": 4375,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c12-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 10.426,
+              "rmsDb": -18.35,
+              "peakDb": -1.42
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 13,
+      "chapter": 3,
+      "code": "C13",
+      "title": "Bảo toàn số khối",
+      "theme": "reaction-eureka",
+      "startFrame": 4452,
+      "endFrame": 4804,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c13-alpha-01",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "counting-excited",
+          "directorNote": "Đếm nhanh bốn cộng mười bốn và mười bảy cộng một đều bằng mười tám",
+          "captionText": "Bốn cộng mười bốn bằng mười tám; mười bảy cộng một cũng bằng mười tám. Tổng số nucleon vẫn là mười tám!",
+          "selectedFile": "audio/bai22/selected/c13-alpha-01.wav",
+          "selectedTake": 1,
+          "durationSec": 5.014,
+          "rmsDb": -16.99,
+          "localStartFrame": 24,
+          "localEndFrame": 145,
+          "globalStartFrame": 4476,
+          "globalEndFrame": 4597,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c13-alpha-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 5.014,
+              "rmsDb": -16.99,
+              "peakDb": -1.09
+            }
+          ]
+        },
+        {
+          "id": "c13-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "confident-summary",
+          "directorNote": "Chốt định luật bảo toàn số khối chuẩn xác",
+          "captionText": "Dù các hạt nhân đã biến đổi, tổng số khối vẫn được bảo toàn.",
+          "selectedFile": "audio/bai22/selected/c13-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 4.299,
+          "rmsDb": -17.45,
+          "localStartFrame": 155,
+          "localEndFrame": 259,
+          "globalStartFrame": 4607,
+          "globalEndFrame": 4711,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c13-linh-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 4.299,
+              "rmsDb": -17.45,
+              "peakDb": -2.52
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 14,
+      "chapter": 3,
+      "code": "C14",
+      "title": "Bảo toàn điện tích",
+      "theme": "reaction-eureka",
+      "startFrame": 4804,
+      "endFrame": 5174,
+      "durationFrames": 370,
+      "durationSec": 15.417,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c14-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "clear-engaging",
+          "directorNote": "Chốt định luật bảo toàn điện tích và lưu ý không bảo toàn khối lượng nghỉ",
+          "captionText": "Tổng điện tích trước và sau phản ứng cũng bằng nhau: hai cộng bảy bằng tám cộng một.",
+          "selectedFile": "audio/bai22/selected/c14-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 5.437,
+          "rmsDb": -18.7,
+          "localStartFrame": 22,
+          "localEndFrame": 153,
+          "globalStartFrame": 4826,
+          "globalEndFrame": 4957,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c14-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 5.437,
+              "rmsDb": -18.7,
+              "peakDb": -4.3
+            }
+          ]
+        },
+        {
+          "id": "c14-nar-02",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "pedagogical-precision",
+          "directorNote": "Nhấn mạnh phân biệt bảo toàn số khối với không bảo toàn khối lượng nghỉ",
+          "captionText": "Lưu ý rằng phản ứng hạt nhân bảo toàn tổng điện tích và số nucleon, chứ không có định luật bảo toàn tổng khối lượng nghỉ.",
+          "selectedFile": "audio/bai22/selected/c14-nar-02.wav",
+          "selectedTake": 1,
+          "durationSec": 7.106,
+          "rmsDb": -18.12,
+          "localStartFrame": 163,
+          "localEndFrame": 334,
+          "globalStartFrame": 4967,
+          "globalEndFrame": 5138,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c14-nar-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.106,
+              "rmsDb": -18.12,
+              "peakDb": -1.74
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 15,
+      "chapter": 4,
+      "code": "C15",
+      "title": "Tại sao hạt nhân không tan rã?",
+      "theme": "nuclear-binding",
+      "startFrame": 5174,
+      "endFrame": 5526,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c15-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "wondering-paradox",
+          "directorNote": "Thắc mắc tự nhiên khi nhớ lại lực đẩy Coulomb ở Bài 21",
+          "captionText": "Ủa, proton đều mang điện dương. Vậy tại sao chúng lại có thể nằm sát nhau bên trong hạt nhân?",
+          "selectedFile": "audio/bai22/selected/c15-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 7.216,
+          "rmsDb": -17.87,
+          "localStartFrame": 24,
+          "localEndFrame": 198,
+          "globalStartFrame": 5198,
+          "globalEndFrame": 5372,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c15-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.216,
+              "rmsDb": -17.87,
+              "peakDb": -0.31
+            }
+          ]
+        },
+        {
+          "id": "c15-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "knowing-wink",
+          "directorNote": "Bật mí đầy hào hứng",
+          "captionText": "Bởi vì còn có một lực khác nữa!",
+          "selectedFile": "audio/bai22/selected/c15-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 1.718,
+          "rmsDb": -18.0,
+          "localStartFrame": 208,
+          "localEndFrame": 250,
+          "globalStartFrame": 5382,
+          "globalEndFrame": 5424,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c15-alpha-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.718,
+              "rmsDb": -18.0,
+              "peakDb": -2.82
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 16,
+      "chapter": 4,
+      "code": "C16",
+      "title": "Lực hạt nhân",
+      "theme": "nuclear-binding",
+      "startFrame": 5526,
+      "endFrame": 5878,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c16-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "authoritative-calm",
+          "directorNote": "Chuẩn xác định nghĩa lực hạt nhân tầm ngắn cỡ mười mũ trừ mười lăm mét",
+          "captionText": "Lực hạt nhân liên kết các nucleon với nhau. Nó rất mạnh ở khoảng cách cỡ kích thước hạt nhân, khoảng mười mũ trừ mười lăm mét, và không phải lực tĩnh điện.",
+          "selectedFile": "audio/bai22/selected/c16-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 9.533,
+          "rmsDb": -18.29,
+          "localStartFrame": 26,
+          "localEndFrame": 255,
+          "globalStartFrame": 5552,
+          "globalEndFrame": 5781,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c16-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 9.533,
+              "rmsDb": -18.29,
+              "peakDb": -0.05
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 17,
+      "chapter": 4,
+      "code": "C17",
+      "title": "Năng lượng liên kết",
+      "theme": "nuclear-binding",
+      "startFrame": 5878,
+      "endFrame": 6230,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c17-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "active-experiment",
+          "directorNote": "Diễn tả việc phải cung cấp năng lượng để tách các nucleon",
+          "captionText": "Muốn tách toàn bộ nucleon ra khỏi hạt nhân, mình phải cung cấp năng lượng.",
+          "selectedFile": "audio/bai22/selected/c17-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 5.286,
+          "rmsDb": -17.99,
+          "localStartFrame": 24,
+          "localEndFrame": 151,
+          "globalStartFrame": 5902,
+          "globalEndFrame": 6029,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c17-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 5.286,
+              "rmsDb": -17.99,
+              "peakDb": -0.4
+            }
+          ]
+        },
+        {
+          "id": "c17-nar-02",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "definition-clear",
+          "directorNote": "Chốt khái niệm năng lượng liên kết E_lk",
+          "captionText": "Năng lượng tối thiểu cần cung cấp để thực hiện việc đó gọi là năng lượng liên kết.",
+          "selectedFile": "audio/bai22/selected/c17-nar-02.wav",
+          "selectedTake": 1,
+          "durationSec": 4.307,
+          "rmsDb": -17.81,
+          "localStartFrame": 161,
+          "localEndFrame": 265,
+          "globalStartFrame": 6039,
+          "globalEndFrame": 6143,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c17-nar-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 4.307,
+              "rmsDb": -17.81,
+              "peakDb": -4.16
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 18,
+      "chapter": 4,
+      "code": "C18",
+      "title": "Năng lượng liên kết riêng",
+      "theme": "nuclear-binding",
+      "startFrame": 6230,
+      "endFrame": 6582,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c18-alpha-01",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "curious-guess",
+          "directorNote": "Đặt giả thuyết ngây thơ dễ thương của học sinh hay nhầm",
+          "captionText": "Hạt nhân lớn hơn có năng lượng liên kết tổng cộng lớn hơn thì chắc bền hơn ha?",
+          "selectedFile": "audio/bai22/selected/c18-alpha-01.wav",
+          "selectedTake": 1,
+          "durationSec": 3.796,
+          "rmsDb": -18.19,
+          "localStartFrame": 22,
+          "localEndFrame": 114,
+          "globalStartFrame": 6252,
+          "globalEndFrame": 6344,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c18-alpha-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 3.796,
+              "rmsDb": -18.19,
+              "peakDb": -0.0
+            }
+          ]
+        },
+        {
+          "id": "c18-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "sharp-correction",
+          "directorNote": "Phản biện thông minh và nêu rõ năng lượng liên kết riêng trên mỗi nucleon",
+          "captionText": "Chưa chắc! Mình còn phải xét năng lượng liên kết riêng, tức năng lượng liên kết tính trung bình trên mỗi nucleon.",
+          "selectedFile": "audio/bai22/selected/c18-linh-02.wav",
+          "selectedTake": 2,
+          "durationSec": 7.108,
+          "rmsDb": -17.81,
+          "localStartFrame": 124,
+          "localEndFrame": 295,
+          "globalStartFrame": 6354,
+          "globalEndFrame": 6525,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c18-linh-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 6.969,
+              "rmsDb": -17.03,
+              "peakDb": -0.76
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c18-linh-02_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.108,
+              "rmsDb": -17.81,
+              "peakDb": -1.24
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c18-linh-02_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.474,
+              "rmsDb": -17.82,
+              "peakDb": -3.19
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 19,
+      "chapter": 4,
+      "code": "C19",
+      "title": "Khám phá đồ thị Hình 22.3",
+      "theme": "nuclear-binding",
+      "startFrame": 6582,
+      "endFrame": 7100,
+      "durationFrames": 518,
+      "durationSec": 21.583,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c19-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "cinematic-landscape",
+          "directorNote": "Dẫn dắt ánh mắt người xem đi dọc 3 vùng đồ thị Hình 22.3",
+          "captionText": "Trên đồ thị Hình 22.3, các hạt nhân trung bình quanh sắt và nickel đạt đỉnh khoảng 8,8 MeV trên nucleon, cao hơn hẳn vùng rất nhẹ và vùng rất nặng.",
+          "selectedFile": "audio/bai22/selected/c19-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 12.374,
+          "rmsDb": -17.92,
+          "localStartFrame": 22,
+          "localEndFrame": 319,
+          "globalStartFrame": 6604,
+          "globalEndFrame": 6901,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c19-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 12.374,
+              "rmsDb": -17.92,
+              "peakDb": -1.5
+            }
+          ]
+        },
+        {
+          "id": "c19-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "aha-realization",
+          "directorNote": "Nhận ra ý nghĩa vùng đỉnh đồ thị",
+          "captionText": "À! Những hạt nhân ở gần vùng đỉnh của đồ thị có mức liên kết trung bình rất lớn.",
+          "selectedFile": "audio/bai22/selected/c19-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 6.334,
+          "rmsDb": -18.89,
+          "localStartFrame": 329,
+          "localEndFrame": 482,
+          "globalStartFrame": 6911,
+          "globalEndFrame": 7064,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c19-linh-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 6.334,
+              "rmsDb": -18.89,
+              "peakDb": -2.69
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 20,
+      "chapter": 5,
+      "code": "C20",
+      "title": "Chiếc cân bí ẩn",
+      "theme": "mass-defect-mystery",
+      "startFrame": 7100,
+      "endFrame": 7452,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c20-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "baffled-surprised",
+          "directorNote": "Ngạc nhiên thật sự khi nhìn chiếc cân Hình 22.4 nghiêng lệch",
+          "captionText": "Ủa? Vẫn là bốn nucleon mà sao khi liên kết lại, khối lượng của hạt nhân lại nhỏ hơn vậy?",
+          "selectedFile": "audio/bai22/selected/c20-linh-01.wav",
+          "selectedTake": 2,
+          "durationSec": 7.198,
+          "rmsDb": -18.28,
+          "localStartFrame": 24,
+          "localEndFrame": 197,
+          "globalStartFrame": 7124,
+          "globalEndFrame": 7297,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c20-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.434,
+              "rmsDb": -17.89,
+              "peakDb": -2.35
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c20-linh-01_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.198,
+              "rmsDb": -18.28,
+              "peakDb": -0.17
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c20-linh-01_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.417,
+              "rmsDb": -17.35,
+              "peakDb": -1.67
+            }
+          ]
+        },
+        {
+          "id": "c20-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "innocent-funny",
+          "directorNote": "Thanh minh hài hước duyên dáng",
+          "captionText": "Tui đâu có làm mất nucleon nào!",
+          "selectedFile": "audio/bai22/selected/c20-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 1.867,
+          "rmsDb": -17.49,
+          "localStartFrame": 207,
+          "localEndFrame": 252,
+          "globalStartFrame": 7307,
+          "globalEndFrame": 7352,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c20-alpha-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.867,
+              "rmsDb": -17.49,
+              "peakDb": -0.52
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c20-alpha-02_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.759,
+              "rmsDb": -17.92,
+              "peakDb": -1.05
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c20-alpha-02_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 1.909,
+              "rmsDb": -16.62,
+              "peakDb": -0.96
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 21,
+      "chapter": 5,
+      "code": "C21",
+      "title": "Độ hụt khối",
+      "theme": "mass-defect-mystery",
+      "startFrame": 7452,
+      "endFrame": 7848,
+      "durationFrames": 396,
+      "durationSec": 16.5,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c21-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "clear-definition",
+          "directorNote": "Đọc rõ định nghĩa độ hụt khối chuẩn SGK",
+          "captionText": "Độ chênh lệch giữa tổng khối lượng các nucleon riêng lẻ và khối lượng hạt nhân gọi là độ hụt khối.",
+          "selectedFile": "audio/bai22/selected/c21-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 7.071,
+          "rmsDb": -16.8,
+          "localStartFrame": 24,
+          "localEndFrame": 194,
+          "globalStartFrame": 7476,
+          "globalEndFrame": 7646,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c21-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.071,
+              "rmsDb": -16.8,
+              "peakDb": -1.36
+            }
+          ]
+        },
+        {
+          "id": "c21-nar-02",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "careful-note",
+          "directorNote": "Nhắc nhở phân biệt khối lượng hạt nhân và khối lượng nguyên tử trung hòa",
+          "captionText": "Khi tính toán, ta cần phân biệt rõ khối lượng hạt nhân với khối lượng nguyên tử trung hòa có chứa thêm các electron.",
+          "selectedFile": "audio/bai22/selected/c21-nar-02.wav",
+          "selectedTake": 1,
+          "durationSec": 6.492,
+          "rmsDb": -18.43,
+          "localStartFrame": 204,
+          "localEndFrame": 360,
+          "globalStartFrame": 7656,
+          "globalEndFrame": 7812,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c21-nar-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 6.492,
+              "rmsDb": -18.43,
+              "peakDb": -4.02
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 22,
+      "chapter": 5,
+      "code": "C22",
+      "title": "Einstein và năng lượng",
+      "theme": "einstein-revelation",
+      "startFrame": 7848,
+      "endFrame": 8210,
+      "durationFrames": 362,
+      "durationSec": 15.083,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c22-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "profound-cinematic",
+          "directorNote": "Sâu lắng, truyền cảm khi giải thích hệ thức Einstein E = mc^2",
+          "captionText": "Khối lượng nghỉ tương ứng với một lượng năng lượng. Khi các nucleon liên kết thành hạt nhân, năng lượng của hệ giảm đi; phần chênh lệch liên hệ với độ hụt khối.",
+          "selectedFile": "audio/bai22/selected/c22-nar-01.wav",
+          "selectedTake": 2,
+          "durationSec": 9.123,
+          "rmsDb": -17.5,
+          "localStartFrame": 22,
+          "localEndFrame": 241,
+          "globalStartFrame": 7870,
+          "globalEndFrame": 8089,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c22-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 9.295,
+              "rmsDb": -18.03,
+              "peakDb": -1.41
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c22-nar-01_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 9.123,
+              "rmsDb": -17.5,
+              "peakDb": -2.48
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c22-nar-01_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 9.396,
+              "rmsDb": -17.81,
+              "peakDb": -3.39
+            }
+          ]
+        },
+        {
+          "id": "c22-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "inspired-wonder",
+          "directorNote": "Ngưỡng mộ trước mối liên hệ sâu sắc giữa khối lượng và năng lượng",
+          "captionText": "Thì ra khối lượng và năng lượng có liên hệ với nhau!",
+          "selectedFile": "audio/bai22/selected/c22-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 3.151,
+          "rmsDb": -16.82,
+          "localStartFrame": 251,
+          "localEndFrame": 327,
+          "globalStartFrame": 8099,
+          "globalEndFrame": 8175,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c22-linh-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 3.151,
+              "rmsDb": -16.82,
+              "peakDb": -3.88
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 23,
+      "chapter": 5,
+      "code": "C23",
+      "title": "Bài toán Helium",
+      "theme": "einstein-revelation",
+      "startFrame": 8210,
+      "endFrame": 8738,
+      "durationFrames": 528,
+      "durationSec": 22.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c23-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "step-by-step-math",
+          "directorNote": "Đọc mạch lạc kết quả độ hụt khối 0,03038 u và năng lượng liên kết 28,3 MeV",
+          "captionText": "Với hạt nhân helium-4, độ hụt khối xấp xỉ 0,03038 u, cho năng lượng liên kết khoảng 28,3 MeV, tương ứng 7,07 MeV trên mỗi nucleon.",
+          "selectedFile": "audio/bai22/selected/c23-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 13.547,
+          "rmsDb": -17.91,
+          "localStartFrame": 22,
+          "localEndFrame": 348,
+          "globalStartFrame": 8232,
+          "globalEndFrame": 8558,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c23-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 13.547,
+              "rmsDb": -17.91,
+              "peakDb": -1.48
+            }
+          ]
+        },
+        {
+          "id": "c23-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "impressed-bright",
+          "directorNote": "Ấn tượng với con số năng lượng ở thang vi mô",
+          "captionText": "Chỉ một hạt nhân nhỏ như vậy mà năng lượng liên kết đã rất đáng kể ở thang vi mô!",
+          "selectedFile": "audio/bai22/selected/c23-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 5.532,
+          "rmsDb": -17.88,
+          "localStartFrame": 358,
+          "localEndFrame": 491,
+          "globalStartFrame": 8568,
+          "globalEndFrame": 8701,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c23-linh-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 5.532,
+              "rmsDb": -17.88,
+              "peakDb": -2.96
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 24,
+      "chapter": 6,
+      "code": "C24",
+      "title": "Bí mật của đường cong",
+      "theme": "fission-pulse",
+      "startFrame": 8738,
+      "endFrame": 9090,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c24-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "deductive-clarity",
+          "directorNote": "Suy luận sắc bén từ đồ thị Hình 22.5",
+          "captionText": "Nếu một hạt nhân rất nặng biến đổi thành các hạt nhân có mức liên kết trung bình lớn hơn, hệ có thể giải phóng năng lượng.",
+          "selectedFile": "audio/bai22/selected/c24-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 8.215,
+          "rmsDb": -17.54,
+          "localStartFrame": 26,
+          "localEndFrame": 224,
+          "globalStartFrame": 8764,
+          "globalEndFrame": 8962,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c24-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 8.215,
+              "rmsDb": -17.54,
+              "peakDb": -3.26
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 25,
+      "chapter": 6,
+      "code": "C25",
+      "title": "Quá trình phân hạch",
+      "theme": "fission-pulse",
+      "startFrame": 9090,
+      "endFrame": 9442,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c25-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "scientific-process",
+          "directorNote": "Mô tả trang trọng tiến trình phân hạch theo Hình 22.6 SGK",
+          "captionText": "Quá trình một hạt nhân nặng hấp thụ neutron, chuyển qua trạng thái kích thích rồi phân chia thành hai hạt nhân nhẹ hơn kèm vài neutron mới được gọi là phân hạch.",
+          "selectedFile": "audio/bai22/selected/c25-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 9.453,
+          "rmsDb": -18.13,
+          "localStartFrame": 24,
+          "localEndFrame": 251,
+          "globalStartFrame": 9114,
+          "globalEndFrame": 9341,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c25-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 9.453,
+              "rmsDb": -18.13,
+              "peakDb": -1.17
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 26,
+      "chapter": 6,
+      "code": "C26",
+      "title": "Phản ứng dây chuyền",
+      "theme": "fission-pulse",
+      "startFrame": 9442,
+      "endFrame": 9884,
+      "durationFrames": 442,
+      "durationSec": 18.417,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c26-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "clear-responsible",
+          "directorNote": "Giải thích phản ứng dây chuyền và nhấn mạnh kiểm soát an toàn",
+          "captionText": "Những neutron sinh ra có thể dẫn đến các phản ứng phân hạch tiếp theo. Vì thế, quá trình có thể tiếp diễn thành dây chuyền.",
+          "selectedFile": "audio/bai22/selected/c26-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 8.52,
+          "rmsDb": -18.69,
+          "localStartFrame": 22,
+          "localEndFrame": 227,
+          "globalStartFrame": 9464,
+          "globalEndFrame": 9669,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c26-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 8.52,
+              "rmsDb": -18.69,
+              "peakDb": -2.23
+            }
+          ]
+        },
+        {
+          "id": "c26-nar-02",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "calm-civic",
+          "directorNote": "Nhấn mạnh việc kiểm soát trạng thái duy trì ổn định trong điện hạt nhân hòa bình",
+          "captionText": "Trong nhà máy điện hạt nhân dân sự, phản ứng dây chuyền luôn được kiểm soát ở trạng thái duy trì ổn định và an toàn.",
+          "selectedFile": "audio/bai22/selected/c26-nar-02.wav",
+          "selectedTake": 1,
+          "durationSec": 7.11,
+          "rmsDb": -17.81,
+          "localStartFrame": 236,
+          "localEndFrame": 407,
+          "globalStartFrame": 9678,
+          "globalEndFrame": 9849,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c26-nar-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.11,
+              "rmsDb": -17.81,
+              "peakDb": -1.51
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 27,
+      "chapter": 7,
+      "code": "C27",
+      "title": "Hành trình đến Mặt Trời",
+      "theme": "solar-journey",
+      "startFrame": 9884,
+      "endFrame": 10236,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c27-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "awe-cosmic",
+          "directorNote": "Ngước nhìn Mặt Trời đầy choáng ngợp và tò mò",
+          "captionText": "Vậy còn Mặt Trời thì sao? Nguồn năng lượng khổng lồ ấy đến từ đâu?",
+          "selectedFile": "audio/bai22/selected/c27-linh-01.wav",
+          "selectedTake": 2,
+          "durationSec": 4.716,
+          "rmsDb": -17.51,
+          "localStartFrame": 24,
+          "localEndFrame": 138,
+          "globalStartFrame": 9908,
+          "globalEndFrame": 10022,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c27-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 6.246,
+              "rmsDb": -18.27,
+              "peakDb": -1.63
+            },
+            {
+              "take": 2,
+              "file": "audio/bai22/takes/c27-linh-01_take2.wav",
+              "styleTag": "Cached take",
+              "durationSec": 4.716,
+              "rmsDb": -17.51,
+              "peakDb": -1.76
+            },
+            {
+              "take": 3,
+              "file": "audio/bai22/takes/c27-linh-01_take3.wav",
+              "styleTag": "Cached take",
+              "durationSec": 4.901,
+              "rmsDb": -17.82,
+              "peakDb": -1.73
+            }
+          ]
+        },
+        {
+          "id": "c27-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "radiant-adventure",
+          "directorNote": "Hào hứng dẫn đường đến thế giới tổng hợp hạt nhân",
+          "captionText": "Lần này mình sẽ khám phá cách các hạt nhân nhẹ kết hợp với nhau!",
+          "selectedFile": "audio/bai22/selected/c27-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 3.039,
+          "rmsDb": -16.68,
+          "localStartFrame": 148,
+          "localEndFrame": 221,
+          "globalStartFrame": 10032,
+          "globalEndFrame": 10105,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c27-alpha-02_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 3.039,
+              "rmsDb": -16.68,
+              "peakDb": -0.41
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 28,
+      "chapter": 7,
+      "code": "C28",
+      "title": "Tổng hợp hạt nhân",
+      "theme": "solar-journey",
+      "startFrame": 10236,
+      "endFrame": 10588,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c28-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "bright-synthesis",
+          "directorNote": "Giải thích sáng rõ khái niệm phản ứng tổng hợp hạt nhân",
+          "captionText": "Hai hạt nhân nhẹ có thể tạo thành hạt nhân nặng hơn và giải phóng năng lượng. Đó là phản ứng tổng hợp hạt nhân.",
+          "selectedFile": "audio/bai22/selected/c28-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 7.979,
+          "rmsDb": -18.68,
+          "localStartFrame": 26,
+          "localEndFrame": 218,
+          "globalStartFrame": 10262,
+          "globalEndFrame": 10454,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c28-linh-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 7.979,
+              "rmsDb": -18.68,
+              "peakDb": -0.47
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 29,
+      "chapter": 7,
+      "code": "C29",
+      "title": "Điều kiện và so sánh",
+      "theme": "solar-journey",
+      "startFrame": 10588,
+      "endFrame": 10940,
+      "durationFrames": 352,
+      "durationSec": 14.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c29-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "grand-synthesis",
+          "directorNote": "Giải thích điều kiện nhiệt độ cực cao và điểm chung tỏa năng lượng",
+          "captionText": "Để phản ứng tổng hợp xảy ra đáng kể, các hạt nhân cần tiến đủ gần để tương tác hạt nhân phát huy tác dụng. Nhiệt độ rất cao, cùng mật độ và thời gian duy trì thích hợp, là điều kiện then chốt.",
+          "selectedFile": "audio/bai22/selected/c29-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 11.073,
+          "rmsDb": -17.79,
+          "localStartFrame": 22,
+          "localEndFrame": 288,
+          "globalStartFrame": 10610,
+          "globalEndFrame": 10876,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "file": "audio/bai22/takes/c29-nar-01_take1.wav",
+              "styleTag": "Cached take",
+              "durationSec": 11.073,
+              "rmsDb": -17.79,
+              "peakDb": -1.18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 30,
+      "chapter": 8,
+      "code": "C30",
+      "title": "Đến lượt bạn khám phá",
+      "theme": "inspiring-finale",
+      "startFrame": 10940,
+      "endFrame": 11330,
+      "durationFrames": 390,
+      "durationSec": 16.25,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c30-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "warm-closing",
+          "directorNote": "Ấm áp, tự hào khép lại hành trình Bài 22 bên cạnh sổ Bài 21",
+          "captionText": "Giờ tụi mình đã biết hạt nhân không chỉ có cấu tạo bên trong, mà còn có thể biến đổi và giải phóng năng lượng.",
+          "selectedFile": "audio/bai22/selected/c30-linh-01.wav",
+          "selectedTake": 2,
+          "durationSec": 7.874,
+          "rmsDb": -18.34,
+          "localStartFrame": 23,
+          "localEndFrame": 212,
+          "globalStartFrame": 10963,
+          "globalEndFrame": 11152,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 7.563,
+              "rmsDb": -18.25,
+              "peakDb": -1.31,
+              "file": "audio/bai22/takes/c30-linh-01_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 7.874,
+              "rmsDb": -18.34,
+              "peakDb": -1.44,
+              "file": "audio/bai22/takes/c30-linh-01_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 7.431,
+              "rmsDb": -17.3,
+              "peakDb": -1.66,
+              "file": "audio/bai22/takes/c30-linh-01_take3.wav"
+            }
+          ]
+        },
+        {
+          "id": "c30-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "inviting-challenge",
+          "directorNote": "Mời gọi người xem tham gia thử thách trên website học liệu",
+          "captionText": "Nhưng bạn có giải thích được vì sao phân hạch và nhiệt hạch đều có thể tỏa năng lượng không? Cùng khám phá tiếp nha!",
+          "selectedFile": "audio/bai22/selected/c30-alpha-02.wav",
+          "selectedTake": 2,
+          "durationSec": 5.164,
+          "rmsDb": -17.92,
+          "localStartFrame": 222,
+          "localEndFrame": 346,
+          "globalStartFrame": 11162,
+          "globalEndFrame": 11286,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 5.611,
+              "rmsDb": -18.15,
+              "peakDb": -0.3,
+              "file": "audio/bai22/takes/c30-alpha-02_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 5.164,
+              "rmsDb": -17.92,
+              "peakDb": -0.63,
+              "file": "audio/bai22/takes/c30-alpha-02_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 5.74,
+              "rmsDb": -17.53,
+              "peakDb": -0.84,
+              "file": "audio/bai22/takes/c30-alpha-02_take3.wav"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

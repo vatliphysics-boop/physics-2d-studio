@@ -1,0 +1,314 @@
+{
+  "linh-walk-cel-1-contact.png": {
+    "size": [
+      380,
+      700
+    ],
+    "pivot": [
+      190,
+      676
+    ],
+    "orig_bbox": [
+      62,
+      70,
+      340,
+      716
+    ]
+  },
+  "linh-walk-cel-2-down.png": {
+    "size": [
+      380,
+      700
+    ],
+    "pivot": [
+      190,
+      676
+    ],
+    "orig_bbox": [
+      387,
+      83,
+      668,
+      712
+    ]
+  },
+  "linh-walk-cel-3-passing.png": {
+    "size": [
+      380,
+      700
+    ],
+    "pivot": [
+      190,
+      676
+    ],
+    "orig_bbox": [
+      728,
+      70,
+      994,
+      715
+    ]
+  },
+  "linh-walk-cel-4-arrive.png": {
+    "size": [
+      380,
+      700
+    ],
+    "pivot": [
+      190,
+      676
+    ],
+    "orig_bbox": [
+      1046,
+      83,
+      1352,
+      722
+    ]
+  },
+  "linh-ots-pose-a-ponder.png": {
+    "size": [
+      480,
+      660
+    ],
+    "head_crown": [
+      195,
+      24
+    ],
+    "orig_bbox": [
+      40,
+      59,
+      385,
+      658
+    ]
+  },
+  "linh-ots-pose-b-lift-marble.png": {
+    "size": [
+      480,
+      660
+    ],
+    "head_crown": [
+      195,
+      24
+    ],
+    "orig_bbox": [
+      392,
+      59,
+      757,
+      657
+    ]
+  },
+  "linh-ots-pose-c-question.png": {
+    "size": [
+      480,
+      660
+    ],
+    "head_crown": [
+      195,
+      24
+    ],
+    "orig_bbox": [
+      789,
+      58,
+      1195,
+      667
+    ]
+  },
+  "prop-glass-marble.png": {
+    "size": [
+      102,
+      101
+    ],
+    "orig_bbox": [
+      1218,
+      73,
+      1312,
+      166
+    ]
+  },
+  "linh-mouth-rest.png": {
+    "size": [
+      93,
+      60
+    ],
+    "orig_bbox": [
+      1216,
+      227,
+      1313,
+      291
+    ]
+  },
+  "linh-mouth-m.png": {
+    "size": [
+      95,
+      61
+    ],
+    "orig_bbox": [
+      1216,
+      311,
+      1315,
+      376
+    ]
+  },
+  "linh-mouth-a.png": {
+    "size": [
+      88,
+      67
+    ],
+    "orig_bbox": [
+      1219,
+      397,
+      1311,
+      468
+    ]
+  },
+  "linh-mouth-o.png": {
+    "size": [
+      72,
+      62
+    ],
+    "orig_bbox": [
+      1227,
+      489,
+      1303,
+      555
+    ]
+  },
+  "linh-blink-closed.png": {
+    "size": [
+      171,
+      80
+    ],
+    "orig_bbox": [
+      1170,
+      610,
+      1345,
+      694
+    ]
+  },
+  "alpha-pose-1-wave.png": {
+    "size": [
+      480,
+      520
+    ],
+    "center": [
+      240,
+      260
+    ],
+    "orig_bbox": [
+      42,
+      179,
+      330,
+      556
+    ]
+  },
+  "alpha-pose-2-coil.png": {
+    "size": [
+      480,
+      520
+    ],
+    "center": [
+      240,
+      260
+    ],
+    "orig_bbox": [
+      338,
+      217,
+      639,
+      557
+    ]
+  },
+  "alpha-pose-3-launch.png": {
+    "size": [
+      480,
+      520
+    ],
+    "center": [
+      240,
+      260
+    ],
+    "orig_bbox": [
+      593,
+      187,
+      1029,
+      571
+    ]
+  },
+  "alpha-pose-4-shock.png": {
+    "size": [
+      480,
+      520
+    ],
+    "center": [
+      240,
+      260
+    ],
+    "orig_bbox": [
+      988,
+      136,
+      1332,
+      621
+    ]
+  },
+  "linh-ecu-1-focus.png": {
+    "size": [
+      440,
+      560
+    ],
+    "head_crown": [
+      200,
+      24
+    ],
+    "orig_bbox": [
+      12,
+      131,
+      355,
+      613
+    ]
+  },
+  "linh-ecu-2-startle.png": {
+    "size": [
+      440,
+      560
+    ],
+    "head_crown": [
+      200,
+      24
+    ],
+    "orig_bbox": [
+      333,
+      127,
+      683,
+      621
+    ]
+  },
+  "linh-ecu-3-eureka.png": {
+    "size": [
+      440,
+      560
+    ],
+    "head_crown": [
+      200,
+      24
+    ],
+    "orig_bbox": [
+      685,
+      129,
+      1059,
+      651
+    ]
+  },
+  "prop-brass-eyepiece.png": {
+    "size": [
+      360,
+      360
+    ],
+    "center": [
+      180,
+      180
+    ],
+    "orig_bbox": [
+      1073,
+      216,
+      1360,
+      516
+    ]
+  }
+}

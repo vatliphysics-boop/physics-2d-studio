@@ -1,7 +1,7 @@
 {
-  "name": "physics-2d-studio",
+  "name": "physics-2d-studio-bai22",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "HÀNH TRÌNH KHÁM PHÁ VẬT LÍ — Tập 02 (Bài 22): Phản ứng hạt nhân và năng lượng liên kết",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -9,10 +9,18 @@
   },
   "private": true,
   "dependencies": {
+    "@remotion/captions": "4.0.547",
     "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/media": "4.0.547",
+    "@remotion/paths": "4.0.547",
+    "@remotion/shapes": "4.0.547",
+    "@remotion/transitions": "4.0.547",
+    "mediabunny": "1.66.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.547"
+    "remotion": "4.0.547",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.547",
@@ -23,10 +31,13 @@
     "typescript": "5.9.3"
   },
   "scripts": {
-    "dev": "remotion studio",
+    "dev": "remotion studio --port=3022 --no-open",
+    "studio": "remotion studio --port=3022 --no-open",
     "build": "remotion bundle",
-    "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "voices:bai22": "/Users/vodoandangkhoi/VieNeu-TTS/.venv/bin/python scripts/direct-voices-bai22.py",
+    "audio:bai22": "node scripts/build-bai22-audio.mjs",
+    "render:bai22": "node scripts/render-bai22-deliverables.mjs",
+    "lint": "eslint src && tsc --noEmit"
   },
   "allowScripts": {
     "esbuild": false

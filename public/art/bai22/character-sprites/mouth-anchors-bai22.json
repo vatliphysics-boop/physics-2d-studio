@@ -1,0 +1,306 @@
+{
+  "linh-ots-pose-a-ponder": {
+    "character": "linh",
+    "canvasSize": [
+      480,
+      660
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/linh-ots-pose-a-ponder-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/linh-sunlit-mouth",
+    "noseInkBottomY": 171,
+    "noseSafeFloorY": 176,
+    "visibleLipClearancePx": 7.44,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 228,
+    "y": 186,
+    "width": 43,
+    "height": 27,
+    "angleDeg": -2.5,
+    "palette": "sunlit"
+  },
+  "linh-ots-pose-b-lift-marble": {
+    "character": "linh",
+    "canvasSize": [
+      480,
+      660
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/linh-ots-pose-b-lift-marble-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/linh-sunlit-mouth",
+    "noseInkBottomY": 170,
+    "noseSafeFloorY": 175,
+    "visibleLipClearancePx": 8.88,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 232,
+    "y": 187,
+    "width": 44,
+    "height": 29,
+    "angleDeg": -5.0,
+    "palette": "sunlit"
+  },
+  "linh-ots-pose-c-question": {
+    "character": "linh",
+    "canvasSize": [
+      480,
+      660
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/linh-ots-pose-c-question-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/linh-sunlit-mouth",
+    "noseInkBottomY": 172,
+    "noseSafeFloorY": 177,
+    "visibleLipClearancePx": 9.88,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 225,
+    "y": 190,
+    "width": 44,
+    "height": 29,
+    "angleDeg": -1.5,
+    "palette": "sunlit"
+  },
+  "linh-ecu-1-focus": {
+    "character": "linh",
+    "canvasSize": [
+      440,
+      560
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/linh-ecu-1-focus-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/linh-darkroom-mouth",
+    "noseInkBottomY": 260,
+    "noseSafeFloorY": 266,
+    "visibleLipClearancePx": 9.68,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 252,
+    "y": 282,
+    "width": 68,
+    "height": 44,
+    "angleDeg": 2.0,
+    "palette": "darkroom"
+  },
+  "linh-ecu-2-startle": {
+    "character": "linh",
+    "canvasSize": [
+      440,
+      560
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/linh-ecu-2-startle-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/linh-darkroom-mouth",
+    "noseInkBottomY": 229,
+    "noseSafeFloorY": 236,
+    "visibleLipClearancePx": 15.24,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 256,
+    "y": 256,
+    "width": 62,
+    "height": 42,
+    "angleDeg": -1.5,
+    "palette": "darkroom"
+  },
+  "linh-ecu-3-eureka": {
+    "character": "linh",
+    "canvasSize": [
+      440,
+      560
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/linh-ecu-3-eureka-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/linh-darkroom-mouth",
+    "noseInkBottomY": 231,
+    "noseSafeFloorY": 238,
+    "visibleLipClearancePx": 13.12,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 249,
+    "y": 257,
+    "width": 72,
+    "height": 46,
+    "angleDeg": 3.5,
+    "palette": "darkroom"
+  },
+  "linh-master-1-microscope": {
+    "character": "linh",
+    "canvasSize": [
+      480,
+      680
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/linh-master-1-microscope-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/linh-sunlit-mouth",
+    "noseInkBottomY": 152,
+    "noseSafeFloorY": 157,
+    "visibleLipClearancePx": 10.28,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 249,
+    "y": 169,
+    "width": 36,
+    "height": 24,
+    "angleDeg": 4.0,
+    "palette": "sunlit"
+  },
+  "linh-master-2-notebook": {
+    "character": "linh",
+    "canvasSize": [
+      480,
+      680
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/linh-master-2-notebook-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/linh-sunlit-mouth",
+    "noseInkBottomY": 158,
+    "noseSafeFloorY": 162,
+    "visibleLipClearancePx": 7.44,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 235,
+    "y": 173,
+    "width": 42,
+    "height": 27,
+    "angleDeg": 2.0,
+    "palette": "sunlit"
+  },
+  "linh-master-3-explain": {
+    "character": "linh",
+    "canvasSize": [
+      480,
+      680
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/linh-master-3-explain-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/linh-sunlit-mouth",
+    "noseInkBottomY": 148,
+    "noseSafeFloorY": 153,
+    "visibleLipClearancePx": 9.6,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 245,
+    "y": 166,
+    "width": 48,
+    "height": 30,
+    "angleDeg": 0.0,
+    "palette": "sunlit"
+  },
+  "linh-master-4-viewer": {
+    "character": "linh",
+    "canvasSize": [
+      480,
+      680
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/linh-master-4-viewer-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/linh-sunlit-mouth",
+    "noseInkBottomY": 151,
+    "noseSafeFloorY": 156,
+    "visibleLipClearancePx": 8.6,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 224,
+    "y": 168,
+    "width": 48,
+    "height": 30,
+    "angleDeg": 0.0,
+    "palette": "sunlit"
+  },
+  "alpha-pose-1-wave": {
+    "character": "alpha",
+    "canvasSize": [
+      480,
+      520
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/alpha-pose-1-wave-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/alpha-solar-mouth",
+    "noseInkBottomY": 154,
+    "noseSafeFloorY": 157,
+    "visibleLipClearancePx": 7.4,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 291,
+    "y": 167,
+    "width": 31,
+    "height": 20,
+    "angleDeg": -8.0,
+    "palette": "solar"
+  },
+  "alpha-pose-4-shock": {
+    "character": "alpha",
+    "canvasSize": [
+      480,
+      520
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/alpha-pose-4-shock-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/alpha-solar-mouth",
+    "noseInkBottomY": 122,
+    "noseSafeFloorY": 126,
+    "visibleLipClearancePx": 12.28,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 321,
+    "y": 141,
+    "width": 34,
+    "height": 24,
+    "angleDeg": 0.0,
+    "palette": "solar"
+  },
+  "alpha-master-1-timetravel": {
+    "character": "alpha",
+    "canvasSize": [
+      480,
+      560
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/alpha-master-1-timetravel-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/alpha-solar-mouth",
+    "noseInkBottomY": 70,
+    "noseSafeFloorY": 74,
+    "visibleLipClearancePx": 5.68,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 295,
+    "y": 81,
+    "width": 30,
+    "height": 19,
+    "angleDeg": -3.0,
+    "palette": "solar"
+  },
+  "alpha-master-2-count22": {
+    "character": "alpha",
+    "canvasSize": [
+      480,
+      560
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/alpha-master-2-count22-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/alpha-solar-mouth",
+    "noseInkBottomY": 54,
+    "noseSafeFloorY": 58,
+    "visibleLipClearancePx": 5.68,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 261,
+    "y": 65,
+    "width": 29,
+    "height": 19,
+    "angleDeg": -2.0,
+    "palette": "solar"
+  },
+  "alpha-master-3-ponder": {
+    "character": "alpha",
+    "canvasSize": [
+      480,
+      560
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/alpha-master-3-ponder-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/alpha-solar-mouth",
+    "noseInkBottomY": 174,
+    "noseSafeFloorY": 177,
+    "visibleLipClearancePx": 3.52,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 215,
+    "y": 182,
+    "width": 25,
+    "height": 16,
+    "angleDeg": 4.0,
+    "palette": "solar"
+  },
+  "alpha-master-4-invite": {
+    "character": "alpha",
+    "canvasSize": [
+      480,
+      560
+    ],
+    "mouthlessSprite": "art/bai22/character-sprites/alpha-master-4-invite-mouthless.png",
+    "visemePrefix": "art/bai22/character-sprites/alpha-solar-mouth",
+    "noseInkBottomY": 58,
+    "noseSafeFloorY": 62,
+    "visibleLipClearancePx": 5.68,
+    "jawPivotTransformOrigin": "50% 18%",
+    "x": 272,
+    "y": 69,
+    "width": 30,
+    "height": 19,
+    "angleDeg": 0.0,
+    "palette": "solar"
+  }
+}
