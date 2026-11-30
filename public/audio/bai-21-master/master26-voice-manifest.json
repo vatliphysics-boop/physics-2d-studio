@@ -1,0 +1,1818 @@
+{
+  "seriesTitle": "HÀNH TRÌNH KHÁM PHÁ VẬT LÍ",
+  "episodeTitle": "Tập 01: BÍ MẬT BÊN TRONG NGUYÊN TỬ",
+  "lessonTitle": "Bài 21: Cấu trúc hạt nhân (SGK Vật lí 12 KNTT, tr. 91–95)",
+  "fps": 24,
+  "sampleRate": 48000,
+  "totalFrames": 11422,
+  "totalDurationSec": 475.917,
+  "totalDurationFormatted": "07:55.92",
+  "totalLines": 48,
+  "totalTakesSynthesized": 66,
+  "scenes": [
+    {
+      "scene": 1,
+      "chapter": 1,
+      "code": "C01",
+      "title": "Thế giới quanh ta",
+      "theme": "mystery-intro",
+      "startFrame": 0,
+      "endFrame": 336,
+      "durationFrames": 336,
+      "durationSec": 14.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c01-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "mysterious-warm",
+          "directorNote": "Giọng trầm ấm, gợi mở bí ẩn vũ trụ, nhịp chậm rãi có khoảng ngân câu hỏi cuối",
+          "captionText": "Mọi thứ quanh chúng ta, từ một giọt nước cho đến những ngôi sao xa xôi, đều được cấu tạo từ nguyên tử. Nhưng bên trong nguyên tử thực sự có gì?",
+          "selectedFile": "audio/bai-21-master/selected/c01-nar-01.wav",
+          "selectedTake": 2,
+          "durationSec": 8.838,
+          "rmsDb": -18.32,
+          "localStartFrame": 26,
+          "localEndFrame": 239,
+          "globalStartFrame": 26,
+          "globalEndFrame": 239,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 8.926,
+              "rmsDb": -17.89,
+              "peakDb": -2.11,
+              "file": "audio/bai-21-master/takes/c01-nar-01_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 8.838,
+              "rmsDb": -18.32,
+              "peakDb": -2.66,
+              "file": "audio/bai-21-master/takes/c01-nar-01_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 9.022,
+              "rmsDb": -17.99,
+              "peakDb": -2.7,
+              "file": "audio/bai-21-master/takes/c01-nar-01_take3.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "chapter": 1,
+      "code": "C02",
+      "title": "Câu hỏi không thể nhìn thấy",
+      "theme": "time-travel",
+      "startFrame": 336,
+      "endFrame": 684,
+      "durationFrames": 348,
+      "durationSec": 14.5,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c02-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "curious-pondering",
+          "directorNote": "Ngạc nhiên nhẹ ở chữ 'Ủa?', nhịp suy tư tự nhiên của nữ sinh Sài Gòn",
+          "captionText": "Ủa? Nguyên tử nhỏ tới mức kính hiển vi quang học cũng không nhìn rõ được. Vậy ngày xưa, làm sao các nhà khoa học biết bên trong nó có gì ta?",
+          "selectedFile": "audio/bai-21-master/selected/c02-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 9.773,
+          "rmsDb": -17.66,
+          "localStartFrame": 19,
+          "localEndFrame": 254,
+          "globalStartFrame": 355,
+          "globalEndFrame": 590,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 9.773,
+              "rmsDb": -17.66,
+              "peakDb": -1.57,
+              "file": "audio/bai-21-master/takes/c02-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c02-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "playful-inviting",
+          "directorNote": "Tinh nghịch, lém lỉnh xuất hiện mời quay ngược thời gian",
+          "captionText": "Muốn biết hả? Cùng tui quay ngược thời gian nha!",
+          "selectedFile": "audio/bai-21-master/selected/c02-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 2.386,
+          "rmsDb": -16.97,
+          "localStartFrame": 265,
+          "localEndFrame": 323,
+          "globalStartFrame": 601,
+          "globalEndFrame": 659,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 2.386,
+              "rmsDb": -16.97,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c02-alpha-02_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 2.291,
+              "rmsDb": -17.33,
+              "peakDb": -1.13,
+              "file": "audio/bai-21-master/takes/c02-alpha-02_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 2.34,
+              "rmsDb": -17.46,
+              "peakDb": -0.63,
+              "file": "audio/bai-21-master/takes/c02-alpha-02_take3.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "chapter": 2,
+      "code": "C03",
+      "title": "Mô hình Thomson",
+      "theme": "time-travel",
+      "startFrame": 684,
+      "endFrame": 1020,
+      "durationFrames": 336,
+      "durationSec": 14.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c03-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "informative-curious",
+          "directorNote": "Kể sinh động hình ảnh chiếc bánh ngọt mận khô",
+          "captionText": "Thomson từng hình dung nguyên tử giống như một chiếc bánh ngọt có mận khô. Những hạt electron âm nằm rải rác trong phần vật chất mang điện dương.",
+          "selectedFile": "audio/bai-21-master/selected/c03-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 10.041,
+          "rmsDb": -17.89,
+          "localStartFrame": 17,
+          "localEndFrame": 258,
+          "globalStartFrame": 701,
+          "globalEndFrame": 942,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 10.041,
+              "rmsDb": -17.89,
+              "peakDb": -2.29,
+              "file": "audio/bai-21-master/takes/c03-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c03-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "nodding-playful",
+          "directorNote": "Gật gù tán thưởng tự nhiên",
+          "captionText": "Nghe cũng hợp lý đó chứ!",
+          "selectedFile": "audio/bai-21-master/selected/c03-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 1.419,
+          "rmsDb": -17.23,
+          "localStartFrame": 268,
+          "localEndFrame": 303,
+          "globalStartFrame": 952,
+          "globalEndFrame": 987,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 1.419,
+              "rmsDb": -17.23,
+              "peakDb": -2.74,
+              "file": "audio/bai-21-master/takes/c03-alpha-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "chapter": 2,
+      "code": "C04",
+      "title": "Kiểm chứng giả thuyết",
+      "theme": "time-travel",
+      "startFrame": 1020,
+      "endFrame": 1516,
+      "durationFrames": 496,
+      "durationSec": 20.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c04-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "historical-documentary",
+          "directorNote": "Trang trọng, mạch lạc như phim tài liệu lịch sử vật lí",
+          "captionText": "Năm 1909, Geiger và Marsden thực hiện các thí nghiệm tán xạ dưới sự hướng dẫn của Rutherford. Những kết quả bất ngờ đã dẫn tới mô hình hạt nhân nguyên tử năm 1911.",
+          "selectedFile": "audio/bai-21-master/selected/c04-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 11.834,
+          "rmsDb": -18.4,
+          "localStartFrame": 17,
+          "localEndFrame": 302,
+          "globalStartFrame": 1037,
+          "globalEndFrame": 1322,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 11.834,
+              "rmsDb": -18.4,
+              "peakDb": -1.16,
+              "file": "audio/bai-21-master/takes/c04-nar-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c04-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "hypothesis-question",
+          "directorNote": "Đặt giả thuyết suy đoán nhẹ nhàng cuối câu",
+          "captionText": "Nếu điện tích dương trải đều như Thomson dự đoán, hạt alpha chắc chỉ bị lệch nhẹ thôi, đúng không?",
+          "selectedFile": "audio/bai-21-master/selected/c04-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 6.605,
+          "rmsDb": -17.53,
+          "localStartFrame": 313,
+          "localEndFrame": 472,
+          "globalStartFrame": 1333,
+          "globalEndFrame": 1492,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 6.605,
+              "rmsDb": -17.53,
+              "peakDb": -0.42,
+              "file": "audio/bai-21-master/takes/c04-linh-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "chapter": 3,
+      "code": "C05",
+      "title": "Khám phá toàn bộ thiết bị",
+      "theme": "prep-discovery",
+      "startFrame": 1516,
+      "endFrame": 1894,
+      "durationFrames": 378,
+      "durationSec": 15.75,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c05-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "eager-focused",
+          "directorNote": "Hào hứng bước tới bàn mô phỏng thiết bị Rutherford",
+          "captionText": "Để kiểm tra nguyên tử có cấu tạo như thế nào, mình cần một thí nghiệm đặc biệt.",
+          "selectedFile": "audio/bai-21-master/selected/c05-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 4.708,
+          "rmsDb": -17.18,
+          "localStartFrame": 19,
+          "localEndFrame": 132,
+          "globalStartFrame": 1535,
+          "globalEndFrame": 1648,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 4.708,
+              "rmsDb": -17.18,
+              "peakDb": -3.0,
+              "file": "audio/bai-21-master/takes/c05-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c05-nar-02",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "clear-apparatus-guide",
+          "directorNote": "Giới thiệu rõ từng kí hiệu R, D, G, S, M theo nhịp camera",
+          "captionText": "Trong hộp chân không G, nguồn R phát chùm hạt alpha hướng vào lá vàng mỏng D, còn màn huỳnh quang S và kính hiển vi M giúp quan sát các đốm sáng.",
+          "selectedFile": "audio/bai-21-master/selected/c05-nar-02.wav",
+          "selectedTake": 1,
+          "durationSec": 8.759,
+          "rmsDb": -18.15,
+          "localStartFrame": 142,
+          "localEndFrame": 353,
+          "globalStartFrame": 1658,
+          "globalEndFrame": 1869,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 8.759,
+              "rmsDb": -18.15,
+              "peakDb": -1.04,
+              "file": "audio/bai-21-master/takes/c05-nar-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "chapter": 3,
+      "code": "C06",
+      "title": "Nguồn phát hạt alpha",
+      "theme": "prep-discovery",
+      "startFrame": 1894,
+      "endFrame": 2230,
+      "durationFrames": 336,
+      "durationSec": 14.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c06-alpha-01",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "proud-energetic",
+          "directorNote": "Tự tin giới thiệu bản thân trước khi biến hình sang mô hình 2p+2n",
+          "captionText": "Giới thiệu nha! Tui là hạt alpha, chính là hạt nhân helium, mang điện tích dương gồm hai proton và hai neutron.",
+          "selectedFile": "audio/bai-21-master/selected/c06-alpha-01.wav",
+          "selectedTake": 1,
+          "durationSec": 5.957,
+          "rmsDb": -16.56,
+          "localStartFrame": 17,
+          "localEndFrame": 160,
+          "globalStartFrame": 1911,
+          "globalEndFrame": 2054,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 5.957,
+              "rmsDb": -16.56,
+              "peakDb": -0.73,
+              "file": "audio/bai-21-master/takes/c06-alpha-01_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 5.435,
+              "rmsDb": -16.86,
+              "peakDb": -1.27,
+              "file": "audio/bai-21-master/takes/c06-alpha-01_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 6.11,
+              "rmsDb": -16.72,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c06-alpha-01_take3.wav"
+            }
+          ]
+        },
+        {
+          "id": "c06-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "smart-observant",
+          "directorNote": "Khẳng định rõ việc dùng chùm hạt trong thí nghiệm mô phỏng",
+          "captionText": "Vậy trong mô phỏng này, mình sẽ dùng chùm hạt alpha để thăm dò bên trong nguyên tử vàng.",
+          "selectedFile": "audio/bai-21-master/selected/c06-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 5.701,
+          "rmsDb": -18.06,
+          "localStartFrame": 173,
+          "localEndFrame": 310,
+          "globalStartFrame": 2067,
+          "globalEndFrame": 2204,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 5.701,
+              "rmsDb": -18.06,
+              "peakDb": -2.37,
+              "file": "audio/bai-21-master/takes/c06-linh-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "chapter": 3,
+      "code": "C07",
+      "title": "Lá vàng và hộp chân không",
+      "theme": "prep-discovery",
+      "startFrame": 2230,
+      "endFrame": 2670,
+      "durationFrames": 440,
+      "durationSec": 18.333,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c07-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "amazed-precise",
+          "directorNote": "Nhấn nhẹ độ mỏng 4 nhân 10 mũ trừ 7 mét",
+          "captionText": "Lá vàng này cực kỳ mỏng, độ dày xấp xỉ bốn nhân mười mũ trừ bảy mét. Nhờ vậy, chúng ta có thể nghiên cứu sự đổi hướng của các hạt alpha khi đi qua nó.",
+          "selectedFile": "audio/bai-21-master/selected/c07-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 10.881,
+          "rmsDb": -17.92,
+          "localStartFrame": 17,
+          "localEndFrame": 279,
+          "globalStartFrame": 2247,
+          "globalEndFrame": 2509,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 10.881,
+              "rmsDb": -17.92,
+              "peakDb": -2.28,
+              "file": "audio/bai-21-master/takes/c07-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c07-nar-02",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "calm-explanatory",
+          "directorNote": "Giải thích rõ vai trò của buồng chân không",
+          "captionText": "Thiết bị được đặt trong môi trường chân không để hạn chế ảnh hưởng của không khí tới chuyển động của các hạt.",
+          "selectedFile": "audio/bai-21-master/selected/c07-nar-02.wav",
+          "selectedTake": 1,
+          "durationSec": 5.249,
+          "rmsDb": -17.54,
+          "localStartFrame": 289,
+          "localEndFrame": 415,
+          "globalStartFrame": 2519,
+          "globalEndFrame": 2645,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 5.249,
+              "rmsDb": -17.54,
+              "peakDb": 0.0,
+              "file": "audio/bai-21-master/takes/c07-nar-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "chapter": 3,
+      "code": "C08",
+      "title": "Màn huỳnh quang và kính hiển vi",
+      "theme": "prep-discovery",
+      "startFrame": 2670,
+      "endFrame": 3006,
+      "durationFrames": 336,
+      "durationSec": 14.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c08-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "clear-curious",
+          "directorNote": "Giải thích cơ chế phát hiện gián tiếp qua đốm sáng huỳnh quang",
+          "captionText": "Mắt thường không nhìn thấy hạt alpha. Nhưng mỗi khi hạt tới màn huỳnh quang, nó có thể tạo ra một đốm sáng nhỏ.",
+          "selectedFile": "audio/bai-21-master/selected/c08-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 7.424,
+          "rmsDb": -18.75,
+          "localStartFrame": 17,
+          "localEndFrame": 196,
+          "globalStartFrame": 2687,
+          "globalEndFrame": 2866,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 7.424,
+              "rmsDb": -18.75,
+              "peakDb": -2.13,
+              "file": "audio/bai-21-master/takes/c08-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c08-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "cheerful-bright",
+          "directorNote": "Vui vẻ, lanh lợi",
+          "captionText": "Nhìn đốm sáng là biết tui đã bay tới đâu rồi!",
+          "selectedFile": "audio/bai-21-master/selected/c08-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 2.141,
+          "rmsDb": -16.97,
+          "localStartFrame": 206,
+          "localEndFrame": 258,
+          "globalStartFrame": 2876,
+          "globalEndFrame": 2928,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 2.141,
+              "rmsDb": -16.97,
+              "peakDb": -1.06,
+              "file": "audio/bai-21-master/takes/c08-alpha-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 9,
+      "chapter": 4,
+      "code": "C09",
+      "title": "Dự đoán trước thực nghiệm",
+      "theme": "experiment-active",
+      "startFrame": 3006,
+      "endFrame": 3342,
+      "durationFrames": 336,
+      "durationSec": 14.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c09-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "thoughtful-prediction",
+          "directorNote": "Mở sổ suy nghĩ và nêu dự đoán từ mô hình Thomson",
+          "captionText": "Theo mô hình Thomson, mình dự đoán hầu hết các hạt alpha sẽ đi qua, hoặc chỉ lệch một chút.",
+          "selectedFile": "audio/bai-21-master/selected/c09-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 6.203,
+          "rmsDb": -17.8,
+          "localStartFrame": 19,
+          "localEndFrame": 168,
+          "globalStartFrame": 3025,
+          "globalEndFrame": 3174,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 6.203,
+              "rmsDb": -17.8,
+              "peakDb": -1.04,
+              "file": "audio/bai-21-master/takes/c09-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c09-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "ready-sprint",
+          "directorNote": "Hào hứng lấy đà sẵn sàng xuất phát",
+          "captionText": "Tui sẵn sàng rồi! Bạn thử đoán xem chuyện gì xảy ra nha... Bắt đầu thôi!",
+          "selectedFile": "audio/bai-21-master/selected/c09-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 4.423,
+          "rmsDb": -18.0,
+          "localStartFrame": 180,
+          "localEndFrame": 287,
+          "globalStartFrame": 3186,
+          "globalEndFrame": 3293,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 4.423,
+              "rmsDb": -18.0,
+              "peakDb": -0.2,
+              "file": "audio/bai-21-master/takes/c09-alpha-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 10,
+      "chapter": 4,
+      "code": "C10",
+      "title": "Quan sát ở vị trí (1)",
+      "theme": "experiment-active",
+      "startFrame": 3342,
+      "endFrame": 3678,
+      "durationFrames": 336,
+      "durationSec": 14.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c10-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "observant-excited",
+          "directorNote": "Bất ngờ thú vị khi thấy rất nhiều đốm sáng ở vị trí (1)",
+          "captionText": "Ồ! Có rất nhiều đốm sáng ở phía đối diện nguồn phát. Điều này cho thấy phần lớn hạt alpha đi qua lá vàng gần như không đổi hướng.",
+          "selectedFile": "audio/bai-21-master/selected/c10-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 9.091,
+          "rmsDb": -17.91,
+          "localStartFrame": 29,
+          "localEndFrame": 248,
+          "globalStartFrame": 3371,
+          "globalEndFrame": 3590,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 9.091,
+              "rmsDb": -17.91,
+              "peakDb": -0.91,
+              "file": "audio/bai-21-master/takes/c10-linh-01_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 11,
+      "chapter": 4,
+      "code": "C11",
+      "title": "Thay đổi vị trí quan sát",
+      "theme": "suspense-inquiry",
+      "startFrame": 3678,
+      "endFrame": 4014,
+      "durationFrames": 336,
+      "durationSec": 14.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c11-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "inquisitive",
+          "directorNote": "Chợt nảy ra ý tưởng đổi góc quan sát",
+          "captionText": "Khoan đã, nếu mình quan sát ở những hướng khác thì sao?",
+          "selectedFile": "audio/bai-21-master/selected/c11-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 3.793,
+          "rmsDb": -18.83,
+          "localStartFrame": 19,
+          "localEndFrame": 111,
+          "globalStartFrame": 3697,
+          "globalEndFrame": 3789,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 3.793,
+              "rmsDb": -18.83,
+              "peakDb": -4.58,
+              "file": "audio/bai-21-master/takes/c11-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c11-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "analytical",
+          "directorNote": "Nhận xét quy luật giảm dần số đốm sáng khi ghi vào sổ",
+          "captionText": "Càng rời xa hướng chuyển động ban đầu, số đốm sáng quan sát được càng ít.",
+          "selectedFile": "audio/bai-21-master/selected/c11-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 4.758,
+          "rmsDb": -18.67,
+          "localStartFrame": 137,
+          "localEndFrame": 252,
+          "globalStartFrame": 3815,
+          "globalEndFrame": 3930,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 4.758,
+              "rmsDb": -18.67,
+              "peakDb": -1.02,
+              "file": "audio/bai-21-master/takes/c11-linh-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 12,
+      "chapter": 4,
+      "code": "C12",
+      "title": "Kết quả bất ngờ tại vị trí (2)",
+      "theme": "unexpected-result",
+      "startFrame": 4014,
+      "endFrame": 4446,
+      "durationFrames": 432,
+      "durationSec": 18.0,
+      "silenceBeforeFirstLineSec": 0.8,
+      "lines": [
+        {
+          "id": "c12-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "startled-disbelief",
+          "directorNote": "Giật mình sững sờ sau khoảng lặng và tia chớp xanh ZnS!",
+          "captionText": "Ủa?! Sao ở phía này vẫn có đốm sáng? Chẳng lẽ có hạt alpha bị bật ngược trở lại?",
+          "selectedFile": "audio/bai-21-master/selected/c12-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 6.376,
+          "rmsDb": -18.11,
+          "localStartFrame": 46,
+          "localEndFrame": 200,
+          "globalStartFrame": 4060,
+          "globalEndFrame": 4214,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 6.376,
+              "rmsDb": -18.11,
+              "peakDb": -2.1,
+              "file": "audio/bai-21-master/takes/c12-linh-01_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 6.248,
+              "rmsDb": -19.73,
+              "peakDb": -2.61,
+              "file": "audio/bai-21-master/takes/c12-linh-01_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 7.735,
+              "rmsDb": -19.5,
+              "peakDb": -2.56,
+              "file": "audio/bai-21-master/takes/c12-linh-01_take3.wav"
+            }
+          ]
+        },
+        {
+          "id": "c12-nar-02",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "measured-scientific",
+          "directorNote": "Trình bày chuẩn xác tỉ số tần suất theo đúng SGK",
+          "captionText": "Theo kết quả được trình bày trong sách giáo khoa, tần suất đốm sáng ở vị trí này chỉ bằng khoảng một phần mười nghìn so với vị trí ban đầu.",
+          "selectedFile": "audio/bai-21-master/selected/c12-nar-02.wav",
+          "selectedTake": 1,
+          "durationSec": 8.082,
+          "rmsDb": -18.07,
+          "localStartFrame": 211,
+          "localEndFrame": 405,
+          "globalStartFrame": 4225,
+          "globalEndFrame": 4419,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 8.082,
+              "rmsDb": -18.07,
+              "peakDb": -2.72,
+              "file": "audio/bai-21-master/takes/c12-nar-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 13,
+      "chapter": 5,
+      "code": "C13",
+      "title": "Hành trình xuyên qua lá vàng",
+      "theme": "subatomic-journey",
+      "startFrame": 4446,
+      "endFrame": 4782,
+      "durationFrames": 336,
+      "durationSec": 14.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c13-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "wondering",
+          "directorNote": "Đặt câu hỏi khi nhìn không gian vi mô rỗng mênh mông",
+          "captionText": "Nếu nguyên tử đặc kín, tại sao nhiều hạt alpha lại xuyên qua dễ dàng như vậy?",
+          "selectedFile": "audio/bai-21-master/selected/c13-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 5.704,
+          "rmsDb": -17.6,
+          "localStartFrame": 24,
+          "localEndFrame": 161,
+          "globalStartFrame": 4470,
+          "globalEndFrame": 4607,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 5.704,
+              "rmsDb": -17.6,
+              "peakDb": -3.05,
+              "file": "audio/bai-21-master/takes/c13-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c13-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "amazed-echo",
+          "directorNote": "Ngạc nhiên thích thú trước khoảng không rộng lớn bên trong nguyên tử",
+          "captionText": "Ở trong này rộng hơn tui tưởng nhiều!",
+          "selectedFile": "audio/bai-21-master/selected/c13-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 1.702,
+          "rmsDb": -15.43,
+          "localStartFrame": 172,
+          "localEndFrame": 213,
+          "globalStartFrame": 4618,
+          "globalEndFrame": 4659,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 1.702,
+              "rmsDb": -15.43,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c13-alpha-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 14,
+      "chapter": 5,
+      "code": "C14",
+      "title": "Ba kiểu chuyển động",
+      "theme": "unexpected-result",
+      "startFrame": 4782,
+      "endFrame": 5118,
+      "durationFrames": 336,
+      "durationSec": 14.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c14-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "focused-physics",
+          "directorNote": "Mô tả rõ 3 quỹ đạo tán xạ Coulomb không va chạm trực tiếp",
+          "captionText": "Hạt alpha đi xa hạt nhân hầu như truyền thẳng, hạt đi gần hơn bị lệch hướng, còn hạt tiếp cận rất gần vùng tâm bị lực đẩy tĩnh điện uốn cong bật ngược.",
+          "selectedFile": "audio/bai-21-master/selected/c14-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 8.747,
+          "rmsDb": -17.72,
+          "localStartFrame": 19,
+          "localEndFrame": 229,
+          "globalStartFrame": 4801,
+          "globalEndFrame": 5011,
+          "silenceInGapAfterSec": 0.5,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 8.747,
+              "rmsDb": -17.72,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c14-nar-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c14-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "shocked-recoil",
+          "directorNote": "Bật thốt sửng sốt khi bị lực đẩy Coulomb hất dội ngược từ xa",
+          "captionText": "Ủa trời! Cái gì vừa đẩy tui vậy?",
+          "selectedFile": "audio/bai-21-master/selected/c14-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 2.079,
+          "rmsDb": -16.72,
+          "localStartFrame": 245,
+          "localEndFrame": 295,
+          "globalStartFrame": 5027,
+          "globalEndFrame": 5077,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 2.079,
+              "rmsDb": -16.72,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c14-alpha-02_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 2.077,
+              "rmsDb": -16.65,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c14-alpha-02_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 2.09,
+              "rmsDb": -16.57,
+              "peakDb": -0.77,
+              "file": "audio/bai-21-master/takes/c14-alpha-02_take3.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 15,
+      "chapter": 5,
+      "code": "C15",
+      "title": "Suy luận từ bằng chứng",
+      "theme": "suspense-inquiry",
+      "startFrame": 5118,
+      "endFrame": 5524,
+      "durationFrames": 406,
+      "durationSec": 16.917,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c15-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "deductive-building",
+          "directorNote": "Suy luận chặt chẽ từng vế, dâng cao cảm xúc ở kết luận cuối",
+          "captionText": "Nhiều hạt đi thẳng, nghĩa là nguyên tử phần lớn là không gian rỗng. Một số hạt bị lệch, chứng tỏ bên trong có vùng điện tích dương đẩy chúng ra xa. Vùng đó chắc phải rất nhỏ, nhưng có thể gây lực đẩy cực mạnh!",
+          "selectedFile": "audio/bai-21-master/selected/c15-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 14.986,
+          "rmsDb": -17.87,
+          "localStartFrame": 19,
+          "localEndFrame": 379,
+          "globalStartFrame": 5137,
+          "globalEndFrame": 5497,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 14.986,
+              "rmsDb": -17.87,
+              "peakDb": -0.5,
+              "file": "audio/bai-21-master/takes/c15-linh-01_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 14.429,
+              "rmsDb": -17.84,
+              "peakDb": -0.4,
+              "file": "audio/bai-21-master/takes/c15-linh-01_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 14.692,
+              "rmsDb": -17.62,
+              "peakDb": -1.65,
+              "file": "audio/bai-21-master/takes/c15-linh-01_take3.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 16,
+      "chapter": 5,
+      "code": "C16",
+      "title": "Phát hiện hạt nhân",
+      "theme": "nucleus-eureka",
+      "startFrame": 5524,
+      "endFrame": 5860,
+      "durationFrames": 336,
+      "durationSec": 14.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c16-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "epic-breakthrough",
+          "directorNote": "Trang trọng, hào sảng mở ra kết luận vĩ đại của Rutherford",
+          "captionText": "Rutherford đi tới một kết luận mang tính bước ngoặt: điện tích dương và gần như toàn bộ khối lượng nguyên tử tập trung tại một vùng rất nhỏ ở tâm.",
+          "selectedFile": "audio/bai-21-master/selected/c16-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 8.242,
+          "rmsDb": -17.62,
+          "localStartFrame": 22,
+          "localEndFrame": 220,
+          "globalStartFrame": 5546,
+          "globalEndFrame": 5744,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 8.242,
+              "rmsDb": -17.62,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c16-nar-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c16-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "eureka-climax",
+          "directorNote": "Vỡ òa phấn khích — khoảnh khắc khám phá mạnh nhất bộ phim!",
+          "captionText": "Đó chính là hạt nhân nguyên tử!",
+          "selectedFile": "audio/bai-21-master/selected/c16-linh-02.wav",
+          "selectedTake": 2,
+          "durationSec": 2.108,
+          "rmsDb": -16.8,
+          "localStartFrame": 230,
+          "localEndFrame": 281,
+          "globalStartFrame": 5754,
+          "globalEndFrame": 5805,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 2.234,
+              "rmsDb": -17.53,
+              "peakDb": -4.81,
+              "file": "audio/bai-21-master/takes/c16-linh-02_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 2.108,
+              "rmsDb": -16.8,
+              "peakDb": -3.87,
+              "file": "audio/bai-21-master/takes/c16-linh-02_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 2.787,
+              "rmsDb": -19.17,
+              "peakDb": -4.74,
+              "file": "audio/bai-21-master/takes/c16-linh-02_take3.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 17,
+      "chapter": 5,
+      "code": "C17",
+      "title": "Mô hình nguyên tử Rutherford",
+      "theme": "nucleus-eureka",
+      "startFrame": 5860,
+      "endFrame": 6216,
+      "durationFrames": 356,
+      "durationSec": 14.833,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c17-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "clear-bright",
+          "directorNote": "Đối chiếu rõ mô hình lịch sử Rutherford với mô hình Thomson",
+          "captionText": "Thay vì điện tích dương trải đều, mô hình lịch sử của Rutherford có một hạt nhân ở tâm và các electron chuyển động ở bên ngoài.",
+          "selectedFile": "audio/bai-21-master/selected/c17-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 9.073,
+          "rmsDb": -17.5,
+          "localStartFrame": 19,
+          "localEndFrame": 237,
+          "globalStartFrame": 5879,
+          "globalEndFrame": 6097,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 9.073,
+              "rmsDb": -17.5,
+              "peakDb": -1.39,
+              "file": "audio/bai-21-master/takes/c17-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c17-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "admiring-cheerful",
+          "directorNote": "Thán phục sức mạnh của một thí nghiệm lịch sử",
+          "captionText": "Một thí nghiệm mà làm thay đổi cả cách con người hiểu về nguyên tử luôn đó!",
+          "selectedFile": "audio/bai-21-master/selected/c17-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 3.465,
+          "rmsDb": -17.26,
+          "localStartFrame": 247,
+          "localEndFrame": 331,
+          "globalStartFrame": 6107,
+          "globalEndFrame": 6191,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 3.465,
+              "rmsDb": -17.26,
+              "peakDb": -3.1,
+              "file": "audio/bai-21-master/takes/c17-alpha-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 18,
+      "chapter": 5,
+      "code": "C18",
+      "title": "Từ Rutherford đến mô hình hiện đại",
+      "theme": "subatomic-journey",
+      "startFrame": 6216,
+      "endFrame": 6618,
+      "durationFrames": 402,
+      "durationSec": 16.75,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c18-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "thoughtful-documentary",
+          "directorNote": "Giải thích rành mạch sự phát triển từ Rutherford -> Bohr -> Đám mây xác suất lượng tử",
+          "captionText": "Mô hình Rutherford vẫn còn những hạn chế. Năm 1913, Bohr bổ sung các tiên đề lượng tử. Sau đó, cơ học lượng tử phát triển mô hình đám mây electron, mô tả mật độ xác suất tìm thấy electron trong không gian nguyên tử.",
+          "selectedFile": "audio/bai-21-master/selected/c18-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 14.631,
+          "rmsDb": -18.08,
+          "localStartFrame": 19,
+          "localEndFrame": 371,
+          "globalStartFrame": 6235,
+          "globalEndFrame": 6587,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 14.631,
+              "rmsDb": -18.08,
+              "peakDb": -1.54,
+              "file": "audio/bai-21-master/takes/c18-nar-01_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 19,
+      "chapter": 6,
+      "code": "C19",
+      "title": "Proton, Neutron và mở rộng Quark",
+      "theme": "subatomic-journey",
+      "startFrame": 6618,
+      "endFrame": 7266,
+      "durationFrames": 648,
+      "durationSec": 27.0,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c19-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "transition-clear",
+          "directorNote": "Làm rõ kiến thức cấu tạo hạt nhân được xác lập sau phát hiện của Rutherford",
+          "captionText": "Những nghiên cứu tiếp nối sau thời Rutherford đã làm sáng tỏ cấu tạo bên trong hạt nhân.",
+          "selectedFile": "audio/bai-21-master/selected/c19-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 5.03,
+          "rmsDb": -17.62,
+          "localStartFrame": 19,
+          "localEndFrame": 140,
+          "globalStartFrame": 6637,
+          "globalEndFrame": 6758,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 5.03,
+              "rmsDb": -17.62,
+              "peakDb": -3.08,
+              "file": "audio/bai-21-master/takes/c19-nar-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c19-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "enthusiastic-teaching",
+          "directorNote": "Giới thiệu proton, neutron, nucleon, ngoại lệ H-1 và mở rộng hạt quark Hình 21.7",
+          "captionText": "Proton mang điện dương, neutron không mang điện, gọi chung là nucleon. Trừ hydrogen thường chỉ có một proton, các hạt nhân đều gồm cả hai loại hạt này; và sâu trong mỗi nucleon còn có các hạt quark nhỏ bé hơn nữa!",
+          "selectedFile": "audio/bai-21-master/selected/c19-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 17.121,
+          "rmsDb": -16.87,
+          "localStartFrame": 148,
+          "localEndFrame": 559,
+          "globalStartFrame": 6766,
+          "globalEndFrame": 7177,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 17.121,
+              "rmsDb": -16.87,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c19-linh-02_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c19-alpha-03",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "proud-counting",
+          "directorNote": "Giơ tay đếm vui vẻ 2 proton, 2 neutron",
+          "captionText": "Như tui nè! Hai proton, hai neutron!",
+          "selectedFile": "audio/bai-21-master/selected/c19-alpha-03.wav",
+          "selectedTake": 1,
+          "durationSec": 2.115,
+          "rmsDb": -16.6,
+          "localStartFrame": 568,
+          "localEndFrame": 619,
+          "globalStartFrame": 7186,
+          "globalEndFrame": 7237,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 2.115,
+              "rmsDb": -16.6,
+              "peakDb": -1.38,
+              "file": "audio/bai-21-master/takes/c19-alpha-03_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 20,
+      "chapter": 6,
+      "code": "C20",
+      "title": "Điện tích và khối lượng",
+      "theme": "prep-discovery",
+      "startFrame": 7266,
+      "endFrame": 7756,
+      "durationFrames": 490,
+      "durationSec": 20.417,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c20-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "clear-analytical",
+          "directorNote": "Giải thích cân khối lượng và điện tích hạt nhân +Ze",
+          "captionText": "Proton mang điện tích cộng e, neutron không mang điện, nên điện tích hạt nhân bằng cộng Z e. Proton và neutron có khối lượng gần bằng nhau, lớn hơn khối lượng electron rất nhiều. Vì vậy, gần như toàn bộ khối lượng nguyên tử nằm ở hạt nhân.",
+          "selectedFile": "audio/bai-21-master/selected/c20-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 18.406,
+          "rmsDb": -17.93,
+          "localStartFrame": 19,
+          "localEndFrame": 461,
+          "globalStartFrame": 7285,
+          "globalEndFrame": 7727,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 18.406,
+              "rmsDb": -17.93,
+              "peakDb": -2.03,
+              "file": "audio/bai-21-master/takes/c20-linh-01_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 21,
+      "chapter": 6,
+      "code": "C21",
+      "title": "Đơn vị khối lượng nguyên tử amu",
+      "theme": "prep-discovery",
+      "startFrame": 7756,
+      "endFrame": 8402,
+      "durationFrames": 646,
+      "durationSec": 26.917,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c21-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "precise-warm",
+          "directorNote": "Định nghĩa chuẩn xác 1 amu = 1/12 khối lượng nguyên tử carbon-12",
+          "captionText": "Để dễ biểu diễn khối lượng của những hạt cực nhỏ, người ta sử dụng đơn vị khối lượng nguyên tử amu, bằng một phần mười hai khối lượng nguyên tử đồng vị carbon-12.",
+          "selectedFile": "audio/bai-21-master/selected/c21-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 9.196,
+          "rmsDb": -17.75,
+          "localStartFrame": 19,
+          "localEndFrame": 240,
+          "globalStartFrame": 7775,
+          "globalEndFrame": 7996,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 9.196,
+              "rmsDb": -17.75,
+              "peakDb": -0.73,
+              "file": "audio/bai-21-master/takes/c21-nar-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c21-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "smart-precise",
+          "directorNote": "Đổi khối lượng proton và neutron sang amu và nhấn mạnh từ 'xấp xỉ'",
+          "captionText": "Tính theo đơn vị này, proton nặng khoảng 1,00728 amu, còn neutron khoảng 1,00867 amu. Như vậy, khối lượng mỗi nucleon đều xấp xỉ một amu.",
+          "selectedFile": "audio/bai-21-master/selected/c21-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 15.149,
+          "rmsDb": -16.88,
+          "localStartFrame": 250,
+          "localEndFrame": 614,
+          "globalStartFrame": 8006,
+          "globalEndFrame": 8370,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 15.149,
+              "rmsDb": -16.88,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c21-linh-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 22,
+      "chapter": 6,
+      "code": "C22",
+      "title": "Kích thước hạt nhân và Bảng 21.1",
+      "theme": "subatomic-journey",
+      "startFrame": 8402,
+      "endFrame": 9186,
+      "durationFrames": 784,
+      "durationSec": 32.667,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c22-nar-01",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "wonder-scale",
+          "directorNote": "So sánh trực quan tỉ lệ 10^4 lần giữa nguyên tử 100 m và hạt nhân cỡ cm",
+          "captionText": "Nếu phóng đại nguyên tử lên đường kính khoảng 100 m như một sân vận động, thì hạt nhân ở tâm chỉ nhỏ cỡ vài centimet, tức nhỏ hơn khoảng mười nghìn lần.",
+          "selectedFile": "audio/bai-21-master/selected/c22-nar-01.wav",
+          "selectedTake": 1,
+          "durationSec": 10.031,
+          "rmsDb": -18.69,
+          "localStartFrame": 19,
+          "localEndFrame": 260,
+          "globalStartFrame": 8421,
+          "globalEndFrame": 8662,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 10.031,
+              "rmsDb": -18.69,
+              "peakDb": -2.1,
+              "file": "audio/bai-21-master/takes/c22-nar-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c22-linh-02",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "observant-clear",
+          "directorNote": "Liên hệ công thức 21.1 (tốt hơn với A > 12) với 8 dòng dữ liệu Bảng 21.1",
+          "captionText": "Theo công thức bán kính gần đúng cho A lớn hơn 12 và dữ liệu Bảng 21.1 từ hydrogen, silicon-28 đến vàng-197 hay uranium-238, hạt nhân càng nhiều nucleon thì bán kính nhìn chung càng lớn, nhưng vẫn cực kỳ nhỏ bé.",
+          "selectedFile": "audio/bai-21-master/selected/c22-linh-02.wav",
+          "selectedTake": 1,
+          "durationSec": 19.618,
+          "rmsDb": -17.6,
+          "localStartFrame": 270,
+          "localEndFrame": 741,
+          "globalStartFrame": 8672,
+          "globalEndFrame": 9143,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 19.618,
+              "rmsDb": -17.6,
+              "peakDb": -2.69,
+              "file": "audio/bai-21-master/takes/c22-linh-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 23,
+      "chapter": 7,
+      "code": "C23",
+      "title": "Kí hiệu hạt nhân",
+      "theme": "experiment-active",
+      "startFrame": 9186,
+      "endFrame": 9696,
+      "durationFrames": 510,
+      "durationSec": 21.25,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c23-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "confident-explaining",
+          "directorNote": "Giải thích rành mạch kí hiệu hạt nhân X, Z, A, N và cách tra bảng tuần hoàn",
+          "captionText": "Mỗi hạt nhân có một kí hiệu riêng: X là kí hiệu hóa học nguyên tố, Z là số proton, còn A là số khối bằng tổng số nucleon. Khi gặp kí hiệu viết gọn chỉ ghi A, ta tra bảng tuần hoàn tìm Z rồi lấy A trừ Z để ra số neutron N.",
+          "selectedFile": "audio/bai-21-master/selected/c23-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 19.217,
+          "rmsDb": -17.24,
+          "localStartFrame": 19,
+          "localEndFrame": 481,
+          "globalStartFrame": 9205,
+          "globalEndFrame": 9667,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 19.217,
+              "rmsDb": -17.24,
+              "peakDb": -1.13,
+              "file": "audio/bai-21-master/takes/c23-linh-01_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 24,
+      "chapter": 7,
+      "code": "C24",
+      "title": "Thử thách đếm hạt",
+      "theme": "experiment-active",
+      "startFrame": 9696,
+      "endFrame": 10212,
+      "durationFrames": 516,
+      "durationSec": 21.5,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c24-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "playful-quiz",
+          "directorNote": "Đặt câu hỏi thử thách vui tươi và chừa nhịp nghỉ cho học sinh nhẩm",
+          "captionText": "Thử thách nhanh nha: nếu hạt nhân silicon có 28 nucleon và 14 proton, thì nó có bao nhiêu neutron?",
+          "selectedFile": "audio/bai-21-master/selected/c24-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 8.475,
+          "rmsDb": -18.09,
+          "localStartFrame": 19,
+          "localEndFrame": 223,
+          "globalStartFrame": 9715,
+          "globalEndFrame": 9919,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 8.475,
+              "rmsDb": -18.09,
+              "peakDb": -0.97,
+              "file": "audio/bai-21-master/takes/c24-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c24-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "quick-triumphant",
+          "directorNote": "Đáp nhanh hào hứng và mở rộng đọc luôn C-12, He-4, N-14, Au-197",
+          "captionText": "Lấy 28 trừ 14! Có 14 neutron! Cùng cách đó, mình xác định được ngay số hạt và kí hiệu của carbon-12, helium-4, nitrogen-14 và vàng-197 luôn!",
+          "selectedFile": "audio/bai-21-master/selected/c24-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 9.475,
+          "rmsDb": -17.98,
+          "localStartFrame": 253,
+          "localEndFrame": 481,
+          "globalStartFrame": 9949,
+          "globalEndFrame": 10177,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 9.475,
+              "rmsDb": -17.98,
+              "peakDb": -0.38,
+              "file": "audio/bai-21-master/takes/c24-alpha-02_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 10.587,
+              "rmsDb": -17.24,
+              "peakDb": -0.19,
+              "file": "audio/bai-21-master/takes/c24-alpha-02_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 9.978,
+              "rmsDb": -17.09,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c24-alpha-02_take3.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 25,
+      "chapter": 8,
+      "code": "C25",
+      "title": "Ba anh em Hydrogen và các đồng vị Carbon",
+      "theme": "prep-discovery",
+      "startFrame": 10212,
+      "endFrame": 10890,
+      "durationFrames": 678,
+      "durationSec": 28.25,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c25-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "warm-insightful",
+          "directorNote": "Giới thiệu 3 đồng vị Hydrogen, định nghĩa đồng vị bền/phóng xạ qua Carbon-12, 13, 14",
+          "captionText": "Hydrogen thường, deuterium và tritium đều có cùng một proton nhưng khác số neutron nên số khối khác nhau. Đó là các đồng vị, gồm đồng vị bền và đồng vị phóng xạ, như bộ ba đồng vị carbon-12, carbon-13 và carbon-14.",
+          "selectedFile": "audio/bai-21-master/selected/c25-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 18.746,
+          "rmsDb": -17.57,
+          "localStartFrame": 19,
+          "localEndFrame": 469,
+          "globalStartFrame": 10231,
+          "globalEndFrame": 10681,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 18.746,
+              "rmsDb": -17.57,
+              "peakDb": -0.31,
+              "file": "audio/bai-21-master/takes/c25-linh-01_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c25-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "bright-aha",
+          "directorNote": "Liên hệ khối lượng đồng vị với sự khác biệt khối lượng riêng ở điều kiện so sánh phù hợp",
+          "captionText": "Cùng một nguyên tố mà khối lượng hạt nhân khác nhau, nên ở cùng điều kiện so sánh, các mẫu khác thành phần đồng vị vẫn có khối lượng riêng khác nhau nha!",
+          "selectedFile": "audio/bai-21-master/selected/c25-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 6.955,
+          "rmsDb": -17.31,
+          "localStartFrame": 479,
+          "localEndFrame": 646,
+          "globalStartFrame": 10691,
+          "globalEndFrame": 10858,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 6.955,
+              "rmsDb": -17.31,
+              "peakDb": -1.49,
+              "file": "audio/bai-21-master/takes/c25-alpha-02_take1.wav"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scene": 26,
+      "chapter": 9,
+      "code": "C26",
+      "title": "Đến lượt bạn khám phá",
+      "theme": "inspiring-finale",
+      "startFrame": 10890,
+      "endFrame": 11422,
+      "durationFrames": 532,
+      "durationSec": 22.167,
+      "silenceBeforeFirstLineSec": 0.0,
+      "lines": [
+        {
+          "id": "c26-linh-01",
+          "role": "linh",
+          "voice": "Mỹ Duyên",
+          "emotion": "inspiring-warm",
+          "directorNote": "Đóng sổ ghi chép, nhìn thẳng người xem truyền cảm hứng khám phá",
+          "captionText": "Từ những đốm sáng rất nhỏ, các nhà khoa học đã khám phá được cấu trúc của nguyên tử. Nhưng nếu chính bạn thực hiện thí nghiệm ảo này thì sao?",
+          "selectedFile": "audio/bai-21-master/selected/c26-linh-01.wav",
+          "selectedTake": 1,
+          "durationSec": 8.501,
+          "rmsDb": -17.64,
+          "localStartFrame": 19,
+          "localEndFrame": 224,
+          "globalStartFrame": 10909,
+          "globalEndFrame": 11114,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 8.501,
+              "rmsDb": -17.64,
+              "peakDb": -1.33,
+              "file": "audio/bai-21-master/takes/c26-linh-01_take1.wav"
+            },
+            {
+              "take": 2,
+              "styleTag": "Dynamic expressive bounce",
+              "durationSec": 8.512,
+              "rmsDb": -17.84,
+              "peakDb": -1.63,
+              "file": "audio/bai-21-master/takes/c26-linh-01_take2.wav"
+            },
+            {
+              "take": 3,
+              "styleTag": "Measured deliberate cadence",
+              "durationSec": 9.096,
+              "rmsDb": -17.47,
+              "peakDb": -2.87,
+              "file": "audio/bai-21-master/takes/c26-linh-01_take3.wav"
+            }
+          ]
+        },
+        {
+          "id": "c26-alpha-02",
+          "role": "alpha",
+          "voice": "Adam",
+          "emotion": "welcoming-enthusiastic",
+          "directorNote": "Vẫy tay rạng rỡ mời học sinh vào phòng thí nghiệm Rutherford V3",
+          "captionText": "Vào phòng thí nghiệm thử cùng tui nha!",
+          "selectedFile": "audio/bai-21-master/selected/c26-alpha-02.wav",
+          "selectedTake": 1,
+          "durationSec": 1.641,
+          "rmsDb": -16.91,
+          "localStartFrame": 233,
+          "localEndFrame": 273,
+          "globalStartFrame": 11123,
+          "globalEndFrame": 11163,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 1.641,
+              "rmsDb": -16.91,
+              "peakDb": -0.0,
+              "file": "audio/bai-21-master/takes/c26-alpha-02_take1.wav"
+            }
+          ]
+        },
+        {
+          "id": "c26-nar-03",
+          "role": "narrator",
+          "voice": "Thái Sơn",
+          "emotion": "inspiring-series-outro",
+          "directorNote": "Lời mời kết tập 01 đầy cảm hứng khoa học",
+          "captionText": "Bạn đã sẵn sàng trở thành nhà vật lí? Hãy đưa ra dự đoán, tìm hiểu thiết bị, thực hiện thí nghiệm ảo và tự mình rút ra kết luận!",
+          "selectedFile": "audio/bai-21-master/selected/c26-nar-03.wav",
+          "selectedTake": 1,
+          "durationSec": 7.912,
+          "rmsDb": -18.06,
+          "localStartFrame": 284,
+          "localEndFrame": 474,
+          "globalStartFrame": 11174,
+          "globalEndFrame": 11364,
+          "silenceInGapAfterSec": 0.0,
+          "takes": [
+            {
+              "take": 1,
+              "styleTag": "Balanced natural delivery",
+              "durationSec": 7.912,
+              "rmsDb": -18.06,
+              "peakDb": -1.8,
+              "file": "audio/bai-21-master/takes/c26-nar-03_take1.wav"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

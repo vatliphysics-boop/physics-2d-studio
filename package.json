@@ -9,10 +9,18 @@
   },
   "private": true,
   "dependencies": {
+    "@remotion/captions": "4.0.547",
     "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/media": "4.0.547",
+    "@remotion/paths": "4.0.547",
+    "@remotion/shapes": "4.0.547",
+    "@remotion/transitions": "4.0.547",
+    "mediabunny": "1.66.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.547"
+    "remotion": "4.0.547",
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.547",
@@ -24,7 +32,16 @@
   },
   "scripts": {
     "dev": "remotion studio",
+    "studio": "remotion studio",
     "build": "remotion bundle",
+    "render:pilot": "remotion render PhysicsLabPilot10s out/pilot-lab-10s.mp4",
+    "render:bai21": "remotion render Bai21CauTrucHatNhan out/bai-21-cau-truc-hat-nhan/bai21-cau-truc-hat-nhan-1080p.mp4",
+    "voice:bai21": "node scripts/build-cinematic-stems-bai21.mjs",
+    "voice:import-wav": "node scripts/import-ai-studio-wav.mjs",
+    "tts": "node scripts/tts-vietnamese.mjs",
+    "sfx": "node scripts/generate-lab-sfx.mjs",
+    "lesson:new": "node scripts/new-lesson.mjs",
+    "probe": "node scripts/probe-output.mjs",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
   },

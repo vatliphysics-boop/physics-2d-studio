@@ -1,0 +1,20 @@
+{
+  "lessonId": "pilot-cam-ung-dien-tu",
+  "title": "Thí nghiệm Cảm ứng điện từ — Vật lí 12",
+  "fps": 30,
+  "durationSec": 10,
+  "lines": [
+    {
+      "id": "line-01-curious",
+      "speaker": "minh-anh",
+      "startSec": 0.4,
+      "text": "Ôi nhìn kìa, khi đưa nam châm qua cuộn dây đồng,"
+    },
+    {
+      "id": "line-02-aha",
+      "speaker": "minh-anh",
+      "startSec": 4.35,
+      "text": "dòng điện cảm ứng hiện lên sóng xanh trên dao động ký luôn nè!"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+1
+00:00:00,100 --> 00:00:04,200
+dòng điện cảm ứng hiện lên sóng xanh trên dao động ký luôn nè!
+

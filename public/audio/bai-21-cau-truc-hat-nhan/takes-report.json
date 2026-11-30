@@ -1,0 +1,184 @@
+[
+  {
+    "id": "narrator-00-intro",
+    "role": "narrator",
+    "speakerLabel": "Dẫn chuyện",
+    "voice": "Thái Sơn",
+    "emotion": "calm-intrigue",
+    "captionText": "Phòng thí nghiệm nguyên tử: Bí ẩn sau tấm lá vàng mỏng.",
+    "selectedFile": "audio/bai-21-cau-truc-hat-nhan/selected/narrator-00-intro.wav",
+    "selectedSource": "VieNeu-TTS v3 Turbo 48kHz (Take 1 - Thái Sơn)",
+    "selectedTake": 1,
+    "durationSec": 2.925,
+    "takes": [
+      {
+        "take": 1,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/narrator-00-intro_take1.wav",
+        "note": "Trầm ấm, ngắn gọn mở màn điện ảnh",
+        "durationSec": 2.925,
+        "rmsDb": -18.88,
+        "peakDb": -2.88
+      },
+      {
+        "take": 2,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/narrator-00-intro_take2.wav",
+        "note": "Chậm rãi, nhấn chiều sâu khám phá",
+        "durationSec": 3.273,
+        "rmsDb": -19.64,
+        "peakDb": -4.06
+      }
+    ]
+  },
+  {
+    "id": "linh-01-curious",
+    "role": "linh",
+    "speakerLabel": "Linh",
+    "voice": "Mỹ Duyên",
+    "emotion": "curious",
+    "captionText": "Khoan đã... Nếu nguyên tử đặc kín như viên bi, làm sao hạt alpha xuyên qua được ta?",
+    "selectedFile": "audio/bai-21-cau-truc-hat-nhan/selected/linh-01-curious.wav",
+    "selectedSource": "VieNeu-TTS v3 Turbo 48kHz (Take 1 - Mỹ Duyên)",
+    "selectedTake": 1,
+    "durationSec": 6.697,
+    "takes": [
+      {
+        "take": 1,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/linh-01-curious_take1.wav",
+        "note": "Tò mò tự nhiên, có nhịp ngập ngừng suy nghĩ sau 'Khoan đã...'",
+        "durationSec": 6.697,
+        "rmsDb": -18.56,
+        "peakDb": -3.24
+      },
+      {
+        "take": 2,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/linh-01-curious_take2.wav",
+        "note": "Nhấn mạnh cụm 'đặc kín như viên bi', giọng nghi vấn rõ nét",
+        "durationSec": 6.713,
+        "rmsDb": -18.5,
+        "peakDb": -3.75
+      },
+      {
+        "take": 3,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/linh-01-curious_take3.wav",
+        "note": "Nhịp trầm suy tư chậm rãi hơn",
+        "durationSec": 6.069,
+        "rmsDb": -18.59,
+        "peakDb": -3.32
+      }
+    ]
+  },
+  {
+    "id": "alpha-02-confident",
+    "role": "alpha",
+    "speakerLabel": "Alpha",
+    "voice": "Adam",
+    "emotion": "confident-playful",
+    "captionText": "Chuyện nhỏ! Để tui thử cho coi!",
+    "selectedFile": "audio/bai-21-cau-truc-hat-nhan/selected/alpha-02-confident.wav",
+    "selectedSource": "VieNeu-TTS v3 Turbo 48kHz (Take 2 - Adam)",
+    "selectedTake": 2,
+    "durationSec": 1.8,
+    "takes": [
+      {
+        "take": 1,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/alpha-02-confident_take1.wav",
+        "note": "Tự tin, tinh nghịch, nhịp nhanh gọn kiểu học trò Sài Gòn",
+        "durationSec": 2.161,
+        "rmsDb": -16.61,
+        "peakDb": -1.33
+      },
+      {
+        "take": 2,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/alpha-02-confident_take2.wav",
+        "note": "Dứt khoát, đầy năng lượng sẵn sàng phóng đi",
+        "durationSec": 1.8,
+        "rmsDb": -17.41,
+        "peakDb": -0.51
+      },
+      {
+        "take": 3,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/alpha-02-confident_take3.wav",
+        "note": "Lém lỉnh, nhẩn nha vế đầu rồi bứt tốc vế sau",
+        "durationSec": 1.85,
+        "rmsDb": -16.9,
+        "peakDb": -0.0
+      }
+    ]
+  },
+  {
+    "id": "alpha-03-shocked",
+    "role": "alpha",
+    "speakerLabel": "Alpha",
+    "voice": "Adam",
+    "emotion": "shocked",
+    "captionText": "Ủa trời?! Cái gì vừa đẩy tui vậy?",
+    "selectedFile": "audio/bai-21-cau-truc-hat-nhan/selected/alpha-03-shocked.wav",
+    "selectedSource": "VieNeu-TTS v3 Turbo 48kHz (Take 1 - Adam)",
+    "selectedTake": 1,
+    "durationSec": 1.832,
+    "takes": [
+      {
+        "take": 1,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/alpha-03-shocked_take1.wav",
+        "note": "Bật thốt sửng sốt thật sự sau cú bật ngược, dồn nhịp",
+        "durationSec": 1.832,
+        "rmsDb": -17.92,
+        "peakDb": -2.31
+      },
+      {
+        "take": 2,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/alpha-03-shocked_take2.wav",
+        "note": "Choáng váng ngơ ngác, ngắt nhẹ giữa hai vế",
+        "durationSec": 2.111,
+        "rmsDb": -16.72,
+        "peakDb": -0.92
+      },
+      {
+        "take": 3,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/alpha-03-shocked_take3.wav",
+        "note": "Tiết tấu gấp gáp, bất ngờ cao trào",
+        "durationSec": 1.643,
+        "rmsDb": -17.32,
+        "peakDb": -1.9
+      }
+    ]
+  },
+  {
+    "id": "linh-04-discovery",
+    "role": "linh",
+    "speakerLabel": "Linh",
+    "voice": "Mỹ Duyên",
+    "emotion": "excited-discovery",
+    "captionText": "Hình như tụi mình vừa phát hiện một bí mật bên trong nguyên tử!",
+    "selectedFile": "audio/bai-21-cau-truc-hat-nhan/selected/linh-04-discovery.wav",
+    "selectedSource": "VieNeu-TTS v3 Turbo 48kHz (Take 2 - Mỹ Duyên)",
+    "selectedTake": 2,
+    "durationSec": 3.486,
+    "takes": [
+      {
+        "take": 1,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/linh-04-discovery_take1.wav",
+        "note": "Phấn khích bừng sáng, nhấn nhịp trước cụm 'một bí mật bên trong nguyên tử!'",
+        "durationSec": 5.046,
+        "rmsDb": -18.52,
+        "peakDb": -4.67
+      },
+      {
+        "take": 2,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/linh-04-discovery_take2.wav",
+        "note": "Reo vui liền mạch, giàu năng lượng khám phá",
+        "durationSec": 3.486,
+        "rmsDb": -16.77,
+        "peakDb": -3.87
+      },
+      {
+        "take": 3,
+        "file": "audio/bai-21-cau-truc-hat-nhan/takes/linh-04-discovery_take3.wav",
+        "note": "Ngạc nhiên trầm trồ rồi vỡ òa ở cuối câu",
+        "durationSec": 4.35,
+        "rmsDb": -18.08,
+        "peakDb": -4.26
+      }
+    ]
+  }
+]

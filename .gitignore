@@ -2,6 +2,12 @@ node_modules
 dist
 .DS_Store
 .env
+.env.*
+__pycache__/
+*.pyc
 
-# Ignore the output video from Git but not videos you import into src/.
+# Ignore rendered output directory & deterministically generated heavy stems/takes
 out
+output/
+public/audio/bai-21-master/stems/
+public/audio/bai-21-master/takes/
