@@ -1,5 +1,10 @@
 node_modules
+dist
 .DS_Store
+.env
+.env.*
+__pycache__/
+*.pyc
 output/
 public/audio/bai22/stems/
 public/audio/bai22/takes/
